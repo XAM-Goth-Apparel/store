@@ -127,7 +127,7 @@ const traducciones = {
     'map-hours-text': { es: 'Dom - Jue: 1:00 PM - 9:00 PM', en: 'Sun - Thu: 1:00 PM - 9:00 PM' },
     'map-store2-name': { es: 'Rincon XAM', en: 'XAM Corner' },
     'map-store2-address': { es: 'Calle 38A N29-29, Centro Comercial Covemeta', en: 'Calle 38A N29-29, Covemeta Shopping Center' },
-    'map-store2-hours': { es: 'Lun - Dom: 10:00 AM - 4:30 PM', en: 'Mon - Sun: 10:00 AM - 4:30 PM' },
+    'map-store2-hours': { es: 'Lun - Vie: 10 AM - 4:30 PM. Sab: 10 AM - 2 PM', en: 'Mon - Fry: 10 AM - 4:30 PM. Sab: 10 AM - 2 PM' },
     'map-store2-type': { es: 'XAM Tienda oficial', en: 'XAM official store' },
     'map-note': { 
         es: 'XAM Goth Apparel es una marca independiente. Nuestros productos están disponibles en estos puntos de venta.', 
@@ -544,7 +544,7 @@ function mostrarUltimosProductos() {
                         <h5 class="card-title" style="cursor: pointer;" data-imagenes='${JSON.stringify(p.imagenes)}' data-index="0">${p.nombre[lang]}</h5>
                         <p class="card-text flex-grow-1">${p.descripcion[lang]}</p>
                         <p class="price">$${p.precio.toLocaleString('es-CO')}</p>
-                        <a href="https://www.instagram.com/direct/t/tucuenta" target="_blank" class="btn btn-buy">
+                        <a href="https://www.instagram.com/xam_gothapparel/" target="_blank" class="btn btn-buy">
                             <i class="bi bi-instagram me-1"></i> 
                             <span data-i18n="buy-btn">Comprar</span>
                         </a>
