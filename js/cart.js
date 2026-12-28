@@ -172,7 +172,7 @@ function renderCart() {
         html += `
             <div class="cart-item" data-id="${item.id}">
                 <div class="cart-item-image">
-                    <img src="${imagenSrc}" alt="${nombre}" onerror="this.src='assets/images/placeholder.jpg'">
+                    <img ${atributosImagen(imagenSrc)} alt="${nombre}" width="80" height="80">
                 </div>
                 <div class="cart-item-info">
                     <h5>${nombre}</h5>

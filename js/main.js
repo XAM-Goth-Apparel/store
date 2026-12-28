@@ -5,56 +5,49 @@
 let idiomaActual = 'es';
 let productos = [];
 
-// ===== FUNCIÓN GLOBAL PARA LIMPIAR RUTAS DE IMÁGENES =====
-function limpiarRutaImagen(ruta) {
-    if (!ruta || typeof ruta !== 'string') return '';
-    if (ruta.startsWith('/')) {
-        return ruta.substring(1);
-    }
-    return ruta;
-}
-
-// ==================================================
-// OBTENER URL BASE DEL SITIO
-// ==================================================
-function getBaseUrl() {
-    const path = window.location.pathname;
-    const repoName = path.split('/')[1] || '';
-    if (repoName && path.includes(repoName)) {
-        return `/${repoName}`;
-    }
-    return '';
-}
-
-const BASE_URL = getBaseUrl();
-
-// ==================================================
-// FUNCIÓN PARA CORREGIR RUTAS DE IMÁGENES
-// ==================================================
+// Rutas relativas compatibles con GitHub Pages y con carritos anteriores.
 function corregirRutaImagen(ruta) {
-    if (!ruta || typeof ruta !== 'string') return '';
-    
-    // Si la ruta ya es absoluta (con http), devolverla tal cual
-    if (ruta.startsWith('http://') || ruta.startsWith('https://')) {
-        return ruta;
-    }
-    
-    // Eliminar barra al inicio
-    if (ruta.startsWith('/')) {
-        ruta = ruta.substring(1);
-    }
-    
-    // Si la ruta comienza con 'assets/' y hay un repositorio, agregar la base
-    if (ruta.startsWith('assets/')) {
-        if (BASE_URL) {
-            return `${BASE_URL}/${ruta}`;
-        }
-    }
-    
-    return ruta;
+    if (!ruta) return '';
+    return ruta.replace(/^\/assets\//, 'assets/')
+        .replace(/^(assets\/images\/product1(?:-[234])?)\.png$/, '$1.webp');
 }
 
-// ==================================================
+function atributosImagen(ruta, diferida = false, inmediata = false) {
+    const original = corregirRutaImagen(ruta);
+    const miniatura = original.replace(/^assets\/images\/(.+\.webp)$/i, 'assets/thumbs/$1');
+    const atributo = diferida ? 'data-src' : 'src';
+    const carga = inmediata ? 'eager' : 'lazy';
+    return `${atributo}="${miniatura}" data-original="${original}" loading="${carga}" decoding="async"`;
+}
+
+// Los productos nuevos pueden publicarse antes de generar sus miniaturas.
+document.addEventListener('error', ({ target }) => {
+    if (!target.matches?.('img[data-original]')) return;
+    const original = target.dataset.original;
+    delete target.dataset.original;
+    if (original && target.getAttribute('src') !== original) target.src = original;
+}, true);
+
+document.addEventListener('slide.bs.carousel', ({ relatedTarget }) => {
+    const img = relatedTarget?.querySelector('img[data-src]');
+    if (!img) return;
+    img.loading = 'eager';
+    img.src = img.dataset.src;
+    delete img.dataset.src;
+});
+
+function imagenesCarrusel(p, inmediata) {
+    if (!p.imagenes?.length) {
+        return '<div class="carousel-item active"><img src="assets/images/logo.png" alt="XAM"></div>';
+    }
+    const fotos = JSON.stringify(p.imagenes).replaceAll("'", '&#39;');
+    return p.imagenes.map((ruta, idx) => `
+        <div class="carousel-item ${idx === 0 ? 'active' : ''}" data-imagenes='${fotos}' data-index="${idx}">
+            <img ${atributosImagen(ruta, idx > 0, inmediata && idx === 0)}
+                 class="d-block w-100" alt="${p.nombre[idiomaActual]}">
+        </div>
+    `).join('');
+}
 
 const traducciones = {
     'nav-home': { es: 'Inicio', en: 'Home' },
@@ -199,31 +192,7 @@ function renderizarProductos() {
         const carouselId = `carousel-${p.id}-${index}`;
         const tieneMultiples = p.imagenes && p.imagenes.length > 1;
         
-        limpiarRutaImagen()
-        
-        // Generar imágenes
-        let imagenesHTML = '';
-        if (p.imagenes && p.imagenes.length > 0) {
-            p.imagenes.forEach((img, idx) => {
-                // Limpiar la ruta de la imagen
-                const imgSrc = limpiarRutaImagen(img);
-                imagenesHTML += `
-                    <div class="carousel-item ${idx === 0 ? 'active' : ''}" data-imagenes='${JSON.stringify(p.imagenes)}' data-index="${idx}">
-                        <img src="${imgSrc}" class="d-block w-100" alt="${p.nombre[idiomaActual]}" 
-                            style="height: 280px; object-fit: cover; background: #0a0a0a; cursor: pointer;">
-                    </div>
-                `;
-            });
-        } else {
-            imagenesHTML = `
-                <div class="carousel-item active">
-                    <img src="assets/images/placeholder.jpg" class="d-block w-100" alt="Sin imagen" 
-                         style="height: 280px; object-fit: cover; background: #222;">
-                </div>
-            `;
-        }
-
-        // Generar puntos indicadores
+        const imagenesHTML = imagenesCarrusel(p, index < 4);
         let puntosHTML = '';
         if (tieneMultiples) {
             p.imagenes.forEach((_, idx) => {
@@ -322,7 +291,7 @@ function renderizarProductos() {
             dot.addEventListener('click', function() {
                 const slideIndex = parseInt(this.dataset.slideTo);
                 const carouselEl = document.getElementById(carouselId);
-                const bsCarousel = bootstrap.Carousel.getInstance(carouselEl);
+                const bsCarousel = bootstrap.Carousel.getOrCreateInstance(carouselEl, { interval: false });
                 if (bsCarousel) {
                     bsCarousel.to(slideIndex);
                 }
@@ -409,15 +378,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // Cargar productos desde el JSON
     cargarProductos();
     
-    // Mostrar últimos productos DESPUÉS de cargar los productos
-    const observer = new MutationObserver(() => {
-        if (productos.length > 0) {
-            mostrarUltimosProductos();
-            observer.disconnect();
-        }
-    });
-    observer.observe(document.body, { childList: true, subtree: true });
-
     // Eventos de filtros
     document.querySelectorAll('.filter-category').forEach(btn => {
         btn.addEventListener('click', function() {
@@ -442,9 +402,6 @@ document.addEventListener('DOMContentLoaded', () => {
             cambiarIdioma(btn.dataset.lang);
         });
     });
-
-    // Cargar productos desde el JSON
-    cargarProductos();
 
     // ===== INICIALIZAR LIGHTBOX =====
     initLightbox();
@@ -479,27 +436,7 @@ function mostrarUltimosProductos() {
         const carouselId = `new-carousel-${p.id}-${index}`;
         const tieneMultiples = p.imagenes && p.imagenes.length > 1;
         
-        let imagenesHTML = '';
-        if (p.imagenes && p.imagenes.length > 0) {
-            p.imagenes.forEach((img, idx) => {
-                // Limpiar ruta de la imagen
-                const imgSrc = limpiarRutaImagen(img);
-                imagenesHTML += `
-                    <div class="carousel-item ${idx === 0 ? 'active' : ''}" data-imagenes='${JSON.stringify(p.imagenes)}' data-index="${idx}">
-                        <img src="${imgSrc}" class="d-block w-100" alt="${p.nombre[lang]}" 
-                             style="height: 280px; object-fit: cover; background: #0a0a0a; cursor: pointer;">
-                    </div>
-                `;
-            });
-        } else {
-            imagenesHTML = `
-                <div class="carousel-item active">
-                    <img src="assets/images/placeholder.jpg" class="d-block w-100" alt="Sin imagen" 
-                         style="height: 280px; object-fit: cover; background: #0a0a0a;">
-                </div>
-            `;
-        }
-
+        const imagenesHTML = imagenesCarrusel(p, false);
         let puntosHTML = '';
         if (tieneMultiples) {
             p.imagenes.forEach((_, idx) => {
@@ -592,7 +529,7 @@ function mostrarUltimosProductos() {
             dot.addEventListener('click', function() {
                 const slideIndex = parseInt(this.dataset.slideTo);
                 const carouselEl = document.getElementById(carouselId);
-                const bsCarousel = bootstrap.Carousel.getInstance(carouselEl);
+                const bsCarousel = bootstrap.Carousel.getOrCreateInstance(carouselEl, { interval: false });
                 if (bsCarousel) {
                     bsCarousel.to(slideIndex);
                 }

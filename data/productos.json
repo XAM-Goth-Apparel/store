@@ -12,10 +12,10 @@
     "precio": 90000,
     "categoria": "maletas",
     "imagenes": [
-      "/assets/images/product1.png",
-      "/assets/images/product1-2.png",
-      "/assets/images/product1-3.png",
-      "/assets/images/product1-4.png"
+      "/assets/images/product1.webp",
+      "/assets/images/product1-2.webp",
+      "/assets/images/product1-3.webp",
+      "/assets/images/product1-4.webp"
     ],
     "activo": true
   },
