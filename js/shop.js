@@ -57,9 +57,25 @@ function heart(id){
     const on=favorites.has(id);
     return `<button class="like" data-like="${id}" aria-pressed="${on}" aria-label="${t('Favoritos','Favorites')}">${icon(on?'heart-fill':'heart')}</button>`;
 }
+function updateFavorites(){
+    const n=[...favorites].filter(product).length;
+    const badge=n?`<small>${n}</small>`:'';
+    const title=t('Favoritos','Favorites');
+    if(!grid){
+        const link=$('#quick [data-favorites]');
+        link.setAttribute('aria-label',title+(n?' '+n:''));
+        link.innerHTML=icon('heart')+badge;
+        return;
+    }
+    const fav=$('[data-fav]');
+    fav.hidden=false;
+    fav.setAttribute('aria-pressed',String(filters.fav));
+    fav.innerHTML=icon(filters.fav?'heart-fill':'heart')+' '+title+badge;
+}
 function navigation(){
-    $('#quick').innerHTML=`<a href="products.html?favorites" aria-label="${t('Favoritos','Favorites')}">${icon('heart')}<small>${[...favorites].filter(product).length}</small></a>
-    <a href="cart.html" data-cart aria-label="${t('Carrito','Cart')}">${icon('bag')}<small id="bag-count">${countCart()}</small></a>`;
+    $('#quick').innerHTML=`${grid?'':'<a href="products.html?favorites" data-favorites></a>'}
+    <a href="cart.html" data-cart aria-label="${t('Carrito','Cart')}">${icon('bag')}<small id="bag-count"></small></a>`;
+    if(!grid)updateFavorites();
 }
 function card(p,index,home=false){
     const id='slides-'+p.id;
@@ -100,10 +116,7 @@ function tools(){
       ])}
       ${select('sort',t('Orden','Sort'),[['new',t('Novedades','Newest')],['asc',t('Precio ↑','Price ↑')],['desc',t('Precio ↓','Price ↓')],['az','A – Z'],['za','Z – A']])}
     </div>`;
-    const fav=$('[data-fav]');
-    fav.hidden=false;
-    fav.setAttribute('aria-pressed',String(filters.fav));
-    fav.innerHTML=icon(filters.fav?'heart-fill':'heart')+' '+t('Favoritos','Favorites');
+    updateFavorites();
     $('[data-reset]').innerHTML=icon('arrow-counterclockwise')+' '+t('Limpiar','Reset');
 }
 function renderGrid(skip=0){
@@ -256,7 +269,7 @@ document.addEventListener('click',async e=>{
         if(favorites.has(id))favorites.delete(id);else favorites.add(id);
         localStorage.setItem('xam-favorites',JSON.stringify([...favorites]));
         all('[data-like="'+id+'"]').forEach(b=>b.outerHTML=heart(id));
-        navigation();
+        updateFavorites();
         if(filters.fav)renderGrid();
     }else if('more' in d){
         filters.limit+=24;
