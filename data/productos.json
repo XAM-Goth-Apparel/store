@@ -26,8 +26,8 @@
       "en": "Spiked Gothic Choker"
     },
     "descripcion": {
-      "es": "Collar gótico hecho con cuero vegano negro y púas metálicas de aleacion de hierro.",
-      "en": "Gothic choker made of black vegan leather and large metallic spikes."
+      "es": "Gargantilla gótica de cuero vegano negro con púas de aleación de hierro.",
+      "en": "Black vegan leather choker with iron alloy spikes."
     },
     "precio": 25000,
     "categoria": "chokers",
@@ -2476,8 +2476,8 @@
   {
     "id": 141,
     "nombre": {
-      "es": "Aretes de Espada Atravesando Corazón Anatomico",
-      "en": "Sword Through Anatomic Heart Earrings"
+      "es": "Aretes de Corazón Anatómico con Espada",
+      "en": "Anatomical Heart and Sword Earrings"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de espada atravesando un corazón de cristal rojo.",
@@ -2803,8 +2803,8 @@
   {
     "id": 160,
     "nombre": {
-      "es": "Gargantilla Estilo Collar de Perro con Decorativos",
-      "en": "Dog Collar Style Choker with Decoratives"
+      "es": "Gargantilla con Taches y Perlas Negras",
+      "en": "Studded Choker with Black Pearls"
     },
     "descripcion": {
       "es": "Collar de cuero vegano negro con hebilla y tachuelas, combinado con cadenas de perlas negras, una pequeña cruz y un dije de estrella.",

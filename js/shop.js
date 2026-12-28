@@ -235,12 +235,12 @@ async function start(){
     }
     reconcile();
     render();
-    if(grid&&history.state?.scrollY)window.scrollTo(0,history.state.scrollY);
+    if(grid&&history.state?.scrollY)document.body.scrollTop=history.state.scrollY;
     if(params.has('id')){
         const p=product(params.get('id'));
         if(p)openDetail(p);
         else notice(t('Este producto no está disponible','This product is unavailable'));
     }
 }
-window.addEventListener('pagehide',()=>{if(grid)history.replaceState({...history.state,scrollY:window.scrollY},'');});
+window.addEventListener('pagehide',()=>{if(grid)history.replaceState({...history.state,scrollY:document.body.scrollTop||window.scrollY},'');});
 start();
