@@ -140,7 +140,7 @@ function render(){
         window.renderSelection?.();
     }
     renderCart();
-    faq();
+    if ($('#new-products-grid')) faq();
 }
 function faq(){
     const box=$('#faq')||document.createElement('section');
