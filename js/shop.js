@@ -137,10 +137,9 @@ function render(){
     if(grid){tools();renderGrid();}
     if($('#new-products-grid')){
         $('#new-products-grid').innerHTML=active().sort((a,b)=>b.id-a.id).slice(0,4).map((p,i)=>card(p,i,true)).join('');
-        window.renderSelection?.();
     }
     renderCart();
-    if ($('#new-products-grid')) faq();
+    faq();
 }
 function faq(){
     const box=$('#faq')||document.createElement('section');
