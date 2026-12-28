@@ -37,6 +37,22 @@ body:has(dialog[open]) { overflow:hidden; }
         background:#151416;border:1px solid var(--line);border-radius:8px;
         box-shadow:0 12px 30px #0008;
     }
+    #category::picker(select) {
+        scrollbar-color:#fff #080808;
+        scrollbar-width:thin;
+        overscroll-behavior:contain;
+    }
+    @supports selector(select::picker(select)::-webkit-scrollbar-thumb) {
+        @media (forced-colors:none) {
+            #category::picker(select) {scrollbar-color:auto;scrollbar-width:auto}
+            #category::picker(select)::-webkit-scrollbar {width:14px;background:#080808}
+            #category::picker(select)::-webkit-scrollbar-thumb {
+                border:3px solid #080808;
+                border-radius:8px;
+                background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 24'%3E%3Cpath fill='%23080808' d='M4 0 5 9 8 12 5 15 4 24 3 15 0 12 3 9Z'/%3E%3C/svg%3E") center/8px 24px no-repeat;
+            }
+        }
+    }
     .toolbar option {padding:9px 12px;border-radius:4px;cursor:pointer}
     .toolbar option::checkmark {order:1;margin-left:auto;color:inherit}
     .toolbar option:focus {outline:none}
