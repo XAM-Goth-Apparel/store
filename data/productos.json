@@ -2,12 +2,12 @@
   {
     "id": 1,
     "nombre": {
-      "es": "Maleta Gotica con Cruz",
-      "en": "Gothic Cross Charm Bagpack"
+      "es": "Maleta Gótica con Cruz",
+      "en": "Gothic Cross Backpack"
     },
     "descripcion": {
-      "es": "Maleta gotica hecha con cuero vegano y decorativos metalicos.",
-      "en": "Gothic backpack made of vegan leather and with metallic decoratives"
+      "es": "Maleta gótica de cuero vegano con adornos metálicos.",
+      "en": "Gothic vegan leather backpack with metal accents."
     },
     "precio": 90000,
     "categoria": "maletas",
@@ -30,7 +30,7 @@
       "en": "Gothic choker made of black vegan leather and large metallic spikes."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/spicky_choker_1.webp",
       "/assets/images/spiky_chocker_2.webp"
@@ -69,7 +69,7 @@
       "en": "Gothic melting heart earrings made of zinc alloy and nickel-free, with chain detail."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/earring_heart_1.webp",
       "/assets/images/earring_heart_2.webp"
@@ -87,7 +87,7 @@
       "en": "Gothic cross earrings made of zinc alloy and nickel-free, with red gem details."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/earring_silver_1.webp",
       "/assets/images/earring_black_1.webp",
@@ -106,7 +106,7 @@
       "en": "Four-pointed star earrings made of zinc alloy and nickel-free."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/earring_star_1.webp",
       "/assets/images/earring_star_2-1.webp"
@@ -124,7 +124,7 @@
       "en": "Blood Moon earrings made of zinc alloy, nickel-free, with crystals and hanging chain."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/moon_earring_1.webp",
       "/assets/images/earring_moon_2.webp",
@@ -143,7 +143,7 @@
       "en": "Skeletal hand gothic cuff made of vegan leather, with chain and metallic hardware. Available in black and white."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/skull bracelets b & w (1).webp",
       "/assets/images/skull bracelets b & w back (1).webp"
@@ -276,7 +276,7 @@
       "en": "Thick chain necklace with metallic spikes distributed around it and a central heart charm with intertwined thorns."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/espinas corazon con cadenas 1.webp"
     ],
@@ -293,7 +293,7 @@
       "en": "Black cord necklace with decorative links and a central red heart charm surrounded by a metallic bone cage."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/corazon rojo con puas y cuerda negra.webp"
     ],
@@ -310,7 +310,7 @@
       "en": "Metallic chain necklace with thorn and small cross details, featuring a central heart charm (available in black or red) surrounded by thorns."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/corazon cuernos con cruces 1.webp",
       "/assets/images/corazon cuernos con cruces 2.webp"
@@ -328,7 +328,7 @@
       "en": "Black cord necklace with a circular pendant containing a five-pointed star made of metallic links."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar pentagrama negro.webp",
       "/assets/images/collar pentagrama negro 2.webp"
@@ -346,7 +346,7 @@
       "en": "Black cord necklace with a silver-toned five-pointed star pendant featuring a textured finish and an elongated bottom point."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar pentagrama metalico y puntudo 1.webp"
     ],
@@ -363,7 +363,7 @@
       "en": "Gothic silver chain necklace with intricate Victorian details, central black stones, and decorative hanging chains."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar grande de princesa gema negra 1.webp"
     ],
@@ -380,7 +380,7 @@
       "en": "Black cord necklace with an ornate gothic cross and a central pentagram. Available in silver or red."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar cruz rojo con diaframa 1.webp",
       "/assets/images/collar cruz negro con diaframa 2.webp"
@@ -398,7 +398,7 @@
       "en": "Metallic chain necklace with thorn-shaped links and small crosses, featuring a central heart charm with a cross. Available in red or silver."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar cruces corazon 3.webp",
       "/assets/images/Collar cruces corazon 1.webp"
@@ -416,7 +416,7 @@
       "en": "Metal ring with a coiled snake design wrapping around the finger, featuring textured scale details."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo serpiente 1.webp",
       "/assets/images/anillo serpiente 2.webp"
@@ -434,7 +434,7 @@
       "en": "Metal ring featuring a stylized skull design with red gem eyes and textured jaw details."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo punisher 1.webp",
       "/assets/images/anillo punisher 2.webp"
@@ -452,7 +452,7 @@
       "en": "Metal ring with a central pentagram held by skeletal hands wrapping around the design."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo pentagrama cogido con manos esqueleticas 1.webp",
       "/assets/images/anillo pentagrama cogido con manos esqueleticas 2.webp"
@@ -470,7 +470,7 @@
       "en": "Metal ring featuring a hooded grim reaper holding a scythe, with red gem eyes and cutout details on the hood."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo parca 1.webp",
       "/assets/images/anillo parca 2.webp"
@@ -488,7 +488,7 @@
       "en": "Metal ring with a skeletal hand design wrapping around the finger, featuring textured bone details and a claw-like end."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo manos esqueleto 1.webp",
       "/assets/images/anillo manos esqueleto 2.webp"
@@ -506,7 +506,7 @@
       "en": "Metal ring featuring a detailed wolf head design, with textured fur and defined facial features."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo lobo bravo 1.webp",
       "/assets/images/anillo lobo bravo 2.webp"
@@ -524,7 +524,7 @@
       "en": "Metal ring with a design of textured feathers coiling around the finger."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo hojas 1.webp",
       "/assets/images/anillo hojas 2.webp"
@@ -542,7 +542,7 @@
       "en": "Metal ring with a central raised pentagram design, featuring cutout details on the sides."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo full pentagrama 1.webp",
       "/assets/images/anillo full pentagrama 2.webp"
@@ -560,7 +560,7 @@
       "en": "Metal ring with a detailed raised rose design, featuring textured petals and a spiral center."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo flor 1.webp",
       "/assets/images/anillo flor 2.webp"
@@ -578,7 +578,7 @@
       "en": "Stainless steel ring with a detailed gas mask design, featuring side filters and a textured finish."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo fallout 1.webp",
       "/assets/images/anillo fallout 2.webp"
@@ -596,7 +596,7 @@
       "en": "Ring with a detailed scorpion design, featuring pincers, a segmented body, and a raised tail."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo escorpion 1.webp",
       "/assets/images/anillo escorpion 2.webp"
@@ -614,7 +614,7 @@
       "en": "Stainless steel ring with a detailed Oni mask design, featuring horns, fangs, and defined facial features."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo demonio oriental 1.webp",
       "/assets/images/anillo demonio oriental 2.webp"
@@ -632,7 +632,7 @@
       "en": "Stainless steel ring with a demonic mask design, featuring horns, pronounced fangs, and raised ornamental patterns."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo demonio calavera 1.webp",
       "/assets/images/anillo demonio calavera 2.webp"
@@ -650,7 +650,7 @@
       "en": "Ring with a detailed raven head design, featuring feather texture and a red gem eye."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo cuervo 1.webp"
     ],
@@ -667,7 +667,7 @@
       "en": "Ring with an elongated raven skull design, featuring carved details, small red gems, and a cutout finish."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo craneo de cuervo marcado 1.webp",
       "/assets/images/anillo craneo de cuervo marcado 3.webp",
@@ -686,7 +686,7 @@
       "en": "Ring with a detailed ram skull design, featuring spiraled horns, red gem eyes, and an inverted cross on the forehead."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo carnero con cruz 1.webp",
       "/assets/images/anillo carnero con cruz 2.webp"
@@ -704,7 +704,7 @@
       "en": "Stainless steel ring with a skull design featuring a carved mark on the forehead and defined jaw details."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo cañavera con marca en la frente 1.webp",
       "/assets/images/anillo cañavera con marca en la frente 2.webp"
@@ -722,7 +722,7 @@
       "en": "Stainless steel ring with a skull design featuring a textured band across the forehead and a circular emblem on top."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo calavera soldado 2.webp",
       "/assets/images/anillo calavera soldado 1.webp",
@@ -741,7 +741,7 @@
       "en": "Stainless steel ring with a textured skull design, featuring a burned effect, red gem eyes, and defined details."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo calavera quemada 1-1.webp",
       "/assets/images/anillo calavera quemada 2.webp"
@@ -759,7 +759,7 @@
       "en": "Stainless steel ring with a skull design and spiraled ram horns, featuring defined details on the skull and jaw."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo calavera con cuernos 1.webp",
       "/assets/images/anillo calavera con cuernos 2.webp"
@@ -777,7 +777,7 @@
       "en": "Ring with a detailed Baphomet head design, featuring curled horns, defined ears, and textured fur."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo baphomet 1.webp",
       "/assets/images/anillo baphomet 2.webp"
@@ -795,7 +795,7 @@
       "en": "Ring with a detailed eagle head design, featuring feather texture and a red gem eye."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo aguila 1.webp",
       "/assets/images/anillo aguila 2.webp"
@@ -813,7 +813,7 @@
       "en": "Black lace choker with cutout details, adorned with small faceted beads and a central red heart charm with bat wings."
     },
     "precio": 28000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker tejido corazon rojo con alas.webp"
     ],
@@ -830,7 +830,7 @@
       "en": "Black lace choker with cutout details, adorned with a silver chain and a central red rose charm with hanging beads."
     },
     "precio": 28000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker tejido con flor y piedra roja.webp"
     ],
@@ -847,7 +847,7 @@
       "en": "Black lace choker with a purple ribbon, adorned with hanging metallic spikes and a central charm with a dark crystal."
     },
     "precio": 28000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker tejido morado con puntas y piedra negra.webp"
     ],
@@ -864,7 +864,7 @@
       "en": "Black lace choker with a purple ribbon, adorned with double chains and a central ornate heart charm with hanging beads."
     },
     "precio": 28000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker tejido morado con corazon y piedra negra.webp"
     ],
@@ -881,7 +881,7 @@
       "en": "Black vegan leather choker with metallic eyelets, adorned with a chain and a central coffin charm with a skeleton on a red background."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker de cuero tumba de esqueleto rojo.webp"
     ],
@@ -898,7 +898,7 @@
       "en": "Black vegan leather choker with metallic studs, adorned with a chain and a central Celtic knot charm."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker de cuero flor abstracta.webp"
     ],
@@ -915,7 +915,7 @@
       "en": "Black vegan leather choker with metallic eyelets, adorned with a chain and a central spider charm with a red stone."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker de cuero arana.webp"
     ],
@@ -932,7 +932,7 @@
       "en": "Black vegan leather choker with metallic eyelets, adorned with a chain and a central ornate cross charm with a star."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker de cuero cruz invertida.webp"
     ],
@@ -949,7 +949,7 @@
       "en": "Vegan leather choker with metallic eyelets, chain, and an oval black stone charm with a rose and ornate frame."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker de cuero piedra negra con flor grabada encima.webp"
     ],
@@ -966,7 +966,7 @@
       "en": "Vegan leather choker with metallic eyelets, chain, and a central ornate cross charm with a black stone."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/chocker de cuero cruz con piedra negra en el centro.webp",
       "/assets/images/chocker de cuero cruz con piedra negra en el centro 2.webp"
@@ -984,7 +984,7 @@
       "en": "Spider earrings with a central red stone. Available in black or silver finish."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes aranas 2.webp",
       "/assets/images/aretes aranas 1.webp"
@@ -1002,7 +1002,7 @@
       "en": "Red coffin earrings with a silver cross in the center."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes tumba cruz.webp"
     ],
@@ -1019,14 +1019,14 @@
       "en": "Black coffin earrings with a silver skull in the center."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes tumba calavera.webp"
     ],
     "activo": true
   },
   {
-    "id": 57,
+    "id": 58,
     "nombre": {
       "es": "Aretes de Esqueleto Completo",
       "en": "Full Skeleton Earrings"
@@ -1036,7 +1036,7 @@
       "en": "Dangling earrings with a detailed full human skeleton design in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes esqueleto.webp"
     ],
@@ -1053,7 +1053,7 @@
       "en": "Dangle earrings with a black rose and an elongated faceted black charm."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes flor negra con roca.webp"
     ],
@@ -1070,7 +1070,7 @@
       "en": "Dangle earrings with a design of a black cat with an angry expression holding a knife."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes gato negro con cuchillo.webp"
     ],
@@ -1087,7 +1087,7 @@
       "en": "Dangle earrings with a detailed anatomical heart design, featuring a black and silver finish."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes corazon negro realista.webp"
     ],
@@ -1104,7 +1104,7 @@
       "en": "Dangle earrings with a sword design and a coiled snake, featuring a black stone in the center."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes serpiente en espada.webp"
     ],
@@ -1121,7 +1121,7 @@
       "en": "Dangle earrings with a melting red heart design, featuring horns, a devil tail, and a black finish."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes corazon diablito.webp"
     ],
@@ -1138,7 +1138,7 @@
       "en": "Dangle earrings with a red crystal heart surrounded by a black thorn frame."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes corazon rojo rodeado de pinchos.webp",
       "/assets/images/aretes corazon rojo rodeado de pinchos 2.webp"
@@ -1156,7 +1156,7 @@
       "en": "Dangle earrings with a white kitty design holding a bloody knife."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes gato tierno con cuchillo ensangrentado.webp"
     ],
@@ -1173,7 +1173,7 @@
       "en": "Dangle earrings with a cutout pentagram design in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes pentagrama plateado.webp"
     ],
@@ -1190,7 +1190,7 @@
       "en": "Dangle earrings with a white skull melting over a red apple."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes manzana calavera.webp"
     ],
@@ -1207,7 +1207,7 @@
       "en": "Dangle earrings with a mystic hand design holding a black heart in the palm."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes manos corazon negro.webp"
     ],
@@ -1224,7 +1224,7 @@
       "en": "Dangle earrings with a skeleton design featuring a mermaid tail in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes sirena esqueleto.webp"
     ],
@@ -1241,7 +1241,7 @@
       "en": "Dangle earrings with a red heart design pierced by a silver sword."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes corazon con espada atravesandolo.webp"
     ],
@@ -1258,7 +1258,7 @@
       "en": "Dangle earrings with an ornate cross design in black tone, featuring a black stone in the center."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes cruces negras grandes.webp"
     ],
@@ -1275,7 +1275,7 @@
       "en": "Dangle earrings with a black bat design featuring red wings and a textured body."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes murcielagos tiernos.webp"
     ],
@@ -1292,7 +1292,7 @@
       "en": "Dangle earrings with a pentagram design made of thorny branches in black tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes pentagrama negro.webp"
     ],
@@ -1309,7 +1309,7 @@
       "en": "Dangle earrings with a plush kitty design. Available in white, gray, or black."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes gatos peludos 1.webp",
       "/assets/images/aretes gatos peludos 2.webp",
@@ -1328,7 +1328,7 @@
       "en": "Dangle earrings with a red moon design and a hanging red drop."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes luna de sangre.webp"
     ],
@@ -1345,7 +1345,7 @@
       "en": "Dangle earrings with a black heart design featuring wings and flame details on top."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes corazon negro con alas.webp"
     ],
@@ -1362,7 +1362,7 @@
       "en": "Dangle earrings with an ornate moon design and a fairy sitting inside."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes hada en medialuna.webp"
     ],
@@ -1379,7 +1379,7 @@
       "en": "Dangle earrings with a textured pentagram design in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes pentagramas pequenos.webp"
     ],
@@ -1396,7 +1396,7 @@
       "en": "Dangle earrings with an ornate cross design in red and silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes cruces rojas.webp"
     ],
@@ -1413,7 +1413,7 @@
       "en": "Dangle earrings with an ornate cutout cross design in silver tone.\n\n"
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes cruces plateadas.webp"
     ],
@@ -1430,7 +1430,7 @@
       "en": "Elastic bracelet with a design of conical spikes that look like metallic chocolate chips."
     },
     "precio": 8000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/manilla chips de metal 1.webp",
       "/assets/images/manilla chips de metal 2.webp"
@@ -1448,7 +1448,7 @@
       "en": "Wrap Leather Bracelet with Elastic Closure"
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete de cuero simple 1.webp",
       "/assets/images/brazalete de cuero simple 2.webp"
@@ -1466,7 +1466,7 @@
       "en": "Wide black vegan leather cuff with metallic studs, decorative buckles, and adjustable closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete dona 1.webp",
       "/assets/images/brazalete dona 2.webp"
@@ -1484,7 +1484,7 @@
       "en": "Wide black vegan leather cuff with metallic studs, side skulls, and a rounded central piece."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete calaveras 1.webp",
       "/assets/images/brazalete calaveras 2.webp"
@@ -1494,18 +1494,17 @@
   {
     "id": 85,
     "nombre": {
-      "es": "Brazalete de Cuero con Tachuelas Redondas",
-      "en": "Round Studded Leather Cuff"
+      "es": "Brazalete Ancho con Taches Cónicos",
+      "en": "Wide Cone Stud Cuff"
     },
     "descripcion": {
-      "es": "Brazalete de cuero vegano negro con tachuelas metálicas redondas y cierre ajustable.",
-      "en": "Black vegan leather cuff with round metallic studs and adjustable closure."
+      "es": "Brazalete ancho de cuero vegano negro con dos filas de taches cónicos plateados.",
+      "en": "Wide black vegan leather cuff with two rows of silver-tone cone studs."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
-      "/assets/images/brazalete mini conos 1.webp",
-      "/assets/images/brazalete calaveras 2-1.webp"
+      "/assets/images/brazalete mini conos 1.webp"
     ],
     "activo": true
   },
@@ -1520,7 +1519,7 @@
       "en": "Black vegan leather cuff with two separate straps, long metallic spikes, and adjustable closure."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete dos tiras 1.webp",
       "/assets/images/brazalete dos tiras 2.webp"
@@ -1538,7 +1537,7 @@
       "en": "Black vegan leather cuff with pyramid studs, conical spikes, and snap buttons."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete cuadrados y pinchos 1.webp",
       "/assets/images/brazalete cuadrados y pinchos 2.webp"
@@ -1556,7 +1555,7 @@
       "en": "Black vegan leather cuff fully covered with metallic pyramid studs."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete cuadros 1.webp",
       "/assets/images/brazalete cuadros 2.webp"
@@ -1574,7 +1573,7 @@
       "en": "Black vegan leather cuff with conical spikes, faceted studs, and snap buttons."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete pinchos 1.webp",
       "/assets/images/brazalete pinchos 2.webp"
@@ -1592,7 +1591,7 @@
       "en": "Black vegan leather tie with metallic studs and a pentagram in the center."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "corbatas",
     "imagenes": [
       "/assets/images/corbata gotica 2.webp",
       "/assets/images/corbata gotica.webp"
@@ -1610,7 +1609,7 @@
       "en": "Articulated metallic claw that fits over the fingers, featuring an ornate design and a sharp tip."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "garras",
     "imagenes": [
       "/assets/images/anillo compuesto feo xd 2.webp",
       "/assets/images/Anillo compuesto feo xd.webp"
@@ -1628,7 +1627,7 @@
       "en": "Articulated metallic claw with a dragon head design, red gem eye, and sharp tip."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "garras",
     "imagenes": [
       "/assets/images/anillo dragon.webp",
       "/assets/images/anillo dragon 2.webp",
@@ -1647,7 +1646,7 @@
       "en": "Dark-toned articulated metal claw with textured details and a sharp tip."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "garras",
     "imagenes": [
       "/assets/images/anillo compuesto negro 2.webp",
       "/assets/images/anillo compuesto negro.webp"
@@ -1665,7 +1664,7 @@
       "en": "Articulated metallic claw with an ornate skull design and a sharp tip."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "garras",
     "imagenes": [
       "/assets/images/anillo compuesto calavera 1.webp",
       "/assets/images/anillo compuesto calavera 2.webp"
@@ -1683,7 +1682,7 @@
       "en": "Black lace choker with cutout details, adorned with hanging red crystals and a central intertwined snakes charm."
     },
     "precio": 28000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/gargantilla tejida a mano serpientes 1-1.webp",
       "/assets/images/gargantilla tejida a mano serpientes 2-1.webp"
@@ -1701,7 +1700,7 @@
       "en": "Black cord necklace with an electric guitar charm in silver and black tone."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar guitarra redonda-1.webp"
     ],
@@ -1718,7 +1717,7 @@
       "en": "Black cord necklace with a V-shaped electric guitar charm in silver tone."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar sharp guitarra-1.webp"
     ],
@@ -1735,7 +1734,7 @@
       "en": "Black cord necklace with an ornate cross charm in silver tone and a red stone in the center."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar cruz con piedra roja-1.webp"
     ],
@@ -1752,7 +1751,7 @@
       "en": "Black cord necklace with an inverted cross charm and a circular pentagram in the center."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar cruz con pentagrama-1.webp"
     ],
@@ -1769,7 +1768,7 @@
       "en": "Black cord necklace with a circular pentagram charm surrounded by engraved symbols."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar pentagrama inscrito en circulo-1.webp"
     ],
@@ -1786,7 +1785,7 @@
       "en": "Black cord necklace with a dragon charm in silver tone, featuring red wings and a central stone."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar dragon rojo-1.webp"
     ],
@@ -1803,7 +1802,7 @@
       "en": "Black cord necklace with a central winged heart charm in silver tone. Available with a black or red heart."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/corazon collar con alas 2-1.webp",
       "/assets/images/collar corazon con alas 1-1.webp"
@@ -1821,7 +1820,7 @@
       "en": "Black cord necklace with a textured feather charm in silver tone and a central eye with a purple stone."
     },
     "precio": 18000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar pluma con ojo.webp"
     ],
@@ -1838,7 +1837,7 @@
       "en": "Silver chain necklace with an articulated rod design and plague doctor beaks."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar con craneos de la peste-1.webp"
     ],
@@ -1855,7 +1854,7 @@
       "en": "Thick silver chain necklace with side spikes and a central green crystal heart charm surrounded by thorns."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar de corazon de espinas verde-1.webp"
     ],
@@ -1872,7 +1871,7 @@
       "en": "Metal ring with a black heart design featuring bat wings."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo corazon negro con alas 1.webp",
       "/assets/images/anillo corazon negro con alas 2.webp"
@@ -1890,7 +1889,7 @@
       "en": "Ring with a rabbit skull design, red ears, and red gem eyes."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo craneo de bunny.webp",
       "/assets/images/anillo craneo de bunny 2.webp"
@@ -1908,7 +1907,7 @@
       "en": "Mismatched dangle earrings with a sun and moon design in black and silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes sol y luna negros.webp"
     ],
@@ -1925,7 +1924,7 @@
       "en": "Dangle earrings with a V-shaped electric guitar design in red, black, and silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes sharp guitarra.webp"
     ],
@@ -1942,7 +1941,7 @@
       "en": "Dangle earrings with a cross design made of roses and a central crystal heart. Available with a red or black heart."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes cruz de rosas con piedra roja.webp",
       "/assets/images/aretes cruz de rosas con piedra negra.webp"
@@ -1960,7 +1959,7 @@
       "en": "Dangle earrings with a spider design featuring blue and black stones, inside a silver heart frame."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes de aranita.webp"
     ],
@@ -1977,7 +1976,7 @@
       "en": "Dangle earrings with a jellyfish design, featuring a shiny purple dome and silver tentacles."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes de medusa.webp"
     ],
@@ -1994,7 +1993,7 @@
       "en": "Dangle earrings with a sitting black and white kitty design."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes de gato negro con blanco.webp"
     ],
@@ -2011,7 +2010,7 @@
       "en": "Dangle earrings with a black cat design next to a white skull."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes de gato y calavera.webp"
     ],
@@ -2028,7 +2027,7 @@
       "en": "Dangle earrings with an ornate sword design in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes espada corta.webp"
     ],
@@ -2045,14 +2044,14 @@
       "en": "Dangle earrings with a black heart design featuring the word \"HORROR\", a stabbed knife, and a spiderweb."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes corazon negro con cuchilo.webp"
     ],
     "activo": true
   },
   {
-    "id": 116,
+    "id": 117,
     "nombre": {
       "es": "Aretes de Hoz Estilizada",
       "en": "Stylized Sickle Earrings"
@@ -2062,7 +2061,7 @@
       "en": "Dangle earrings with a stylized sickle design in silver tone, featuring a textured handle."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes hoe.webp"
     ],
@@ -2079,7 +2078,7 @@
       "en": "Dangle earrings with a spider design in silver tone and a black stone in the center."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes aranas finas.webp"
     ],
@@ -2096,7 +2095,7 @@
       "en": "Dangle earrings with a textured skeletal hand design in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes manos esqueleto.webp"
     ],
@@ -2113,7 +2112,7 @@
       "en": "Dangle earrings with a curved blade sword design and a textured handle in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes espada larga.webp"
     ],
@@ -2130,7 +2129,7 @@
       "en": "Black vegan leather cuff with round studs and side metallic spikes."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete puas y taches redondos.webp"
     ],
@@ -2147,7 +2146,7 @@
       "en": "Black vegan leather bracer with round studs and lace-up closure."
     },
     "precio": 40000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazaletes grades de taches redondos.webp",
       "/assets/images/brazaletes grades de taches redondos 2.webp"
@@ -2165,7 +2164,7 @@
       "en": "Ring with an intertwined snakes or branches design, featuring a central stone. Available with a black or red stone."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillos serpientes con roca negra 2.webp",
       "/assets/images/anillo serpiente con roca negra 1.webp",
@@ -2185,7 +2184,7 @@
       "en": "Ring with a detailed bulldog head design, featuring marked texture and a red gem eye."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo perro bravo.webp"
     ],
@@ -2202,7 +2201,7 @@
       "en": "Ring with a skull design featuring red gem eyes, crowned by smaller skulls and ornate details."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo craneo ancestral.webp",
       "/assets/images/anillo craneo ancestral 2.webp"
@@ -2220,7 +2219,7 @@
       "en": "Ring with a skull design featuring a honeycomb texture, a red gem eye, and cutout details."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo craneo con agujeros 1.webp",
       "/assets/images/anillo craneo con agujeros 2.webp"
@@ -2238,7 +2237,7 @@
       "en": "Ring with a horned skull design, featuring marked texture and red gem eyes."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo... ni idea xd 1.webp",
       "/assets/images/anillo... ni idea xd 2.webp"
@@ -2256,7 +2255,7 @@
       "en": "Ring with a black cross design featuring silver edges and ornate tips."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo cruz fina 1.webp",
       "/assets/images/anillo cruz fina 2.webp"
@@ -2274,7 +2273,7 @@
       "en": "Ring with a black cross pattée design, featuring a small decorative cross on the side."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo cruz gorda 1.webp",
       "/assets/images/anillo cruz gorda 2.webp"
@@ -2292,7 +2291,7 @@
       "en": "Ring with a square black stone and cutout design on the sides."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo piedra cuadrada y negra 1.webp",
       "/assets/images/anillo piedra cuadrada y negra 2.webp"
@@ -2310,7 +2309,7 @@
       "en": "Ring with a detailed Anubis head design, featuring an Egyptian headdress and the Ankh symbol on the side."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo anubis.webp"
     ],
@@ -2327,7 +2326,7 @@
       "en": "Ring with a spider on a web design, featuring a black stone in the center."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo web con arana y piedra negra-1.webp"
     ],
@@ -2344,7 +2343,7 @@
       "en": "Ring with an oval black stone and an ornate frame with cutout details."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "anillos",
     "imagenes": [
       "/assets/images/anillo piedra negra redonda 1-1.webp",
       "/assets/images/anillo piedra negra redonda 2-1.webp"
@@ -2362,7 +2361,7 @@
       "en": "Black vegan leather cuff with two rows of pyramid studs and snap closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete dos lineas de cuadros-1.webp",
       "/assets/images/brazalete dos lineas de cuadros 2.webp"
@@ -2380,7 +2379,7 @@
       "en": "Black acrylic knit sweater with a white and gray skull pattern."
     },
     "precio": 100000,
-    "categoria": "camisas",
+    "categoria": "chaquetas",
     "imagenes": [
       "/assets/images/sueter calaveras 1.webp",
       "/assets/images/sueter calaveras 2.webp"
@@ -2426,15 +2425,15 @@
   {
     "id": 138,
     "nombre": {
-      "es": "Brazalete de Cuero con Tachuelas Redondas",
-      "en": "Round Studded Leather Cuff"
+      "es": "Brazalete Delgado con Taches Redondos",
+      "en": "Slim Round Stud Cuff"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con tachuelas metálicas redondas y cierre a presión.",
       "en": "Black vegan leather cuff with round metallic studs and snap closure."
     },
     "precio": 10000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete una linea de tacches redondos.webp"
     ],
@@ -2451,7 +2450,7 @@
       "en": "Dangle earrings with a cutout heart design, adorned with skulls and ornate details in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes corazon con calaveras.webp"
     ],
@@ -2468,7 +2467,7 @@
       "en": "Dangle earrings with a multi-pointed star design in silver tone, featuring a black stone in the center."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes estrella con piedra negra.webp"
     ],
@@ -2485,7 +2484,7 @@
       "en": "Dangle earrings with a sword design piercing a red crystal heart."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes de corazon realista atravezado por espada.webp"
     ],
@@ -2502,7 +2501,7 @@
       "en": "Dangle earrings with a cutout and ornate gothic cross design in silver tone."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes de cruz estilizada.webp"
     ],
@@ -2519,7 +2518,7 @@
       "en": "Dangle earrings with a bat design in silver tone and a red stone in the center."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "aretes",
     "imagenes": [
       "/assets/images/aretes de murcielago con piedra roja.webp"
     ],
@@ -2536,7 +2535,7 @@
       "en": "Black vegan leather cuff with metallic rings, decorative chains, and adjustable closure."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/cinturilla de cadenas dentro de circulos.webp"
     ],
@@ -2553,7 +2552,7 @@
       "en": "Black vegan leather cuff with a center buckle, metallic corner studs, and decorative stitching."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/cinturilla con correa en el medio.webp"
     ],
@@ -2570,7 +2569,7 @@
       "en": "Black vegan leather cuff with a decorative metallic chain and snap closure."
     },
     "precio": 10000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/brazalete de una linea decorado con cadena.webp"
     ],
@@ -2587,7 +2586,7 @@
       "en": "Black hat with a spiderweb and spider pin, a studded band, and metallic eyelets on the brim."
     },
     "precio": 65000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/sombrero gotico arana.webp"
     ],
@@ -2604,7 +2603,7 @@
       "en": "Black gothic cowboy hat with a pentagram pin, a studded band, and metallic eyelets on the brim."
     },
     "precio": 65000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/sombrero gotico pentagrama.webp"
     ],
@@ -2621,7 +2620,7 @@
       "en": "Black gothic cowboy hat with an ornate cross pin and metallic eyelets on the brim."
     },
     "precio": 65000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/sombrero gotico cruz grande.webp"
     ],
@@ -2638,7 +2637,7 @@
       "en": "Spider set with necklace, earrings, and ring featuring a red stone (necklace includes a hanging drop). Also available in a black stone version."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "conjuntos",
     "imagenes": [
       "/assets/images/combo aranas 1.webp",
       "/assets/images/combo aranas 2.webp"
@@ -2656,7 +2655,7 @@
       "en": "Set of two black cord necklaces: one with a sparkling star and the other with a black electric guitar charm."
     },
     "precio": 30000,
-    "categoria": "accesorios",
+    "categoria": "conjuntos",
     "imagenes": [
       "/assets/images/21.webp"
     ],
@@ -2673,7 +2672,7 @@
       "en": "Chain necklace with a central eagle charm with spread wings over a cutout circular medallion. Available in silver or black finish."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/23.webp",
       "/assets/images/24.webp",
@@ -2692,7 +2691,7 @@
       "en": "Black vegan leather cap with metallic spikes on the front and a decorative side buckle."
     },
     "precio": 65000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/26.webp"
     ],
@@ -2709,7 +2708,7 @@
       "en": "Black vegan leather cap with a distressed finish, bat ears, metallic spikes, and a hanging ring on the front."
     },
     "precio": 85000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/27.webp"
     ],
@@ -2726,7 +2725,7 @@
       "en": "Black vegan leather cuff with texture, a central skull cross, embedded black stones, and a metallic ball border."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/31.webp"
     ],
@@ -2743,7 +2742,7 @@
       "en": "Black vegan leather cuff with a central skull dagger, embedded black stones, and a metallic ball border."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/29.webp"
     ],
@@ -2777,7 +2776,7 @@
       "en": "Silver chain necklace with a light stone heart charm surrounded by textured wings."
     },
     "precio": 20000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar de angel bola.webp"
     ],
@@ -2794,7 +2793,7 @@
       "en": "Vegan leather choker with an animal print, metallic links, spikes, small hanging crosses, and a central star charm with chains."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/gargantilla tigre.webp",
       "/assets/images/gargantilla tigre 2.webp"
@@ -2812,7 +2811,7 @@
       "en": "Black vegan leather choker with a buckle and studs, combined with black pearl chains, a small cross, and a star charm."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/Gargantilla de perrito.webp"
     ],
@@ -2829,7 +2828,7 @@
       "en": "Choker made of intertwined black rubber-like straps, with a central red stone, cross details, and a chain with a hanging red stone charm."
     },
     "precio": 40000,
-    "categoria": "accesorios",
+    "categoria": "chokers",
     "imagenes": [
       "/assets/images/xdxdxdxd.webp"
     ],
@@ -2846,7 +2845,7 @@
       "en": "Black leather bracelet with a metallic skull in the center and a buckle closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/manilla calavera dorada.webp"
     ],
@@ -2863,7 +2862,7 @@
       "en": "Black leather bracelet with a skull and crossbones in the center, featuring a metallic buckle closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/manilla calavera pirata.webp"
     ],
@@ -2880,7 +2879,7 @@
       "en": "Black leather bracelet with a central cutout metallic plate and a buckle closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/manilla circulos.webp"
     ],
@@ -2897,7 +2896,7 @@
       "en": "Black leather bracelet with a central cutout metallic cross plate and a buckle closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/manilla cruces unidas.webp"
     ],
@@ -2914,7 +2913,7 @@
       "en": "Black leather bracelet with a rectangular plate and a gold cross in the center, featuring a metallic buckle closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/Manilla cruz dorada pequena.webp"
     ],
@@ -2931,7 +2930,7 @@
       "en": "Black leather bracelet with a central metallic plate and a cross with geometric engravings, featuring a buckle closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/Manilla cruz dorada.webp"
     ],
@@ -2948,7 +2947,7 @@
       "en": "Black leather bracelet with a central cutout metallic Star of David plate, featuring a buckle closure."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "pulseras",
     "imagenes": [
       "/assets/images/Manilla Isreal.webp"
     ],
@@ -2965,7 +2964,7 @@
       "en": "Black vegan leather belt with decorative metallic bullets and a double-prong buckle."
     },
     "precio": 50000,
-    "categoria": "accesorios",
+    "categoria": "correas",
     "imagenes": [
       "/assets/images/corra balas.webp",
       "/assets/images/correa balas 2.webp"
@@ -2983,7 +2982,7 @@
       "en": "Black vegan leather belt with a double metallic buckle and decorative eyelets along the length."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "correas",
     "imagenes": [
       "/assets/images/correa de aros sencilla.webp"
     ],
@@ -3000,7 +2999,7 @@
       "en": "Black vegan leather belt with an organic curved metallic buckle and four-pointed star studs."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "correas",
     "imagenes": [
       "/assets/images/correa hebilla grande.webp"
     ],
@@ -3017,7 +3016,7 @@
       "en": "Wide black vegan leather corset belt with side elastic, metallic rings, and decorative chains."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "correas",
     "imagenes": [
       "/assets/images/50.webp"
     ],
@@ -3034,7 +3033,7 @@
       "en": "Burgundy vegan leather cropped jacket with a high collar, metallic snap buttons, and black elastic cuffs and waist."
     },
     "precio": 130000,
-    "categoria": "camisas",
+    "categoria": "chaquetas",
     "imagenes": [
       "/assets/images/37.webp",
       "/assets/images/36.webp",
@@ -3053,7 +3052,7 @@
       "en": "Black vegan leather cropped jacket with a collar, metallic snaps, elastic waist, and a side strap with a buckle."
     },
     "precio": 130000,
-    "categoria": "camisas",
+    "categoria": "chaquetas",
     "imagenes": [
       "/assets/images/38.webp",
       "/assets/images/40.webp"
@@ -3071,7 +3070,7 @@
       "en": "Cropped vegan leather jacket with a high collar and front zipper closure. Available in black or burgundy."
     },
     "precio": 110000,
-    "categoria": "camisas",
+    "categoria": "chaquetas",
     "imagenes": [
       "/assets/images/42.webp",
       "/assets/images/41.webp",
@@ -3093,7 +3092,7 @@
       "en": "Black vegan leather cropped jacket with a high collar, metallic snaps, and white stripes along the sleeves."
     },
     "precio": 130000,
-    "categoria": "camisas",
+    "categoria": "chaquetas",
     "imagenes": [
       "/assets/images/49.webp",
       "/assets/images/48.webp",
@@ -3130,7 +3129,7 @@
       "en": "Black cord necklace with a quartz point pendant in a silver-tone setting. Available in red, yellow, green, blue, lilac, and white. Price per necklace."
     },
     "precio": 15000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/collar-cuarzo-colores.webp",
       "/assets/images/collar-cuarzo-rojo.webp",
@@ -3153,7 +3152,7 @@
       "en": "Black zip-up hoodie with front pockets and fluffy gray trim around the hood."
     },
     "precio": 95000,
-    "categoria": "camisas",
+    "categoria": "chaquetas",
     "imagenes": [
       "/assets/images/saco-capucha-gris.webp"
     ],
@@ -3255,7 +3254,7 @@
       "en": "Wide black belt with three rows of silver-tone pyramid studs and a rectangular buckle."
     },
     "precio": 45000,
-    "categoria": "accesorios",
+    "categoria": "correas",
     "imagenes": [
       "/assets/images/correa-piramides.webp"
     ],
@@ -3272,7 +3271,7 @@
       "en": "Black belt with large metal eyelets, round studs, and a silver-tone buckle."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "correas",
     "imagenes": [
       "/assets/images/correa-ojales-negra.webp"
     ],
@@ -3289,7 +3288,7 @@
       "en": "White belt with large metal eyelets, round studs, and a silver-tone buckle."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "correas",
     "imagenes": [
       "/assets/images/correa-ojales-blanca.webp"
     ],
@@ -3306,7 +3305,7 @@
       "en": "Fuzzy black hat with two curved horns and side flaps."
     },
     "precio": 75000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/gorro-cuernos.webp"
     ],
@@ -3323,7 +3322,7 @@
       "en": "Soft, fuzzy black hat with wide earflaps."
     },
     "precio": 75000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/gorro-orejeras.webp"
     ],
@@ -3340,7 +3339,7 @@
       "en": "Black knit beanie with crosses, chains, safety pins, and small bat wings at the corners."
     },
     "precio": 75000,
-    "categoria": "accesorios",
+    "categoria": "gorros",
     "imagenes": [
       "/assets/images/gorro-cruces.webp"
     ],
@@ -3357,7 +3356,7 @@
       "en": "Pair of black fingerless gloves with perforations, heart-shaped cutouts, and snap closures at the wrists."
     },
     "precio": 35000,
-    "categoria": "accesorios",
+    "categoria": "guantes",
     "imagenes": [
       "/assets/images/guantes-corazon.webp"
     ],
@@ -3408,7 +3407,7 @@
       "en": "Stainless steel necklace with seven spike charms spaced across the front."
     },
     "precio": 25000,
-    "categoria": "accesorios",
+    "categoria": "collares",
     "imagenes": [
       "/assets/images/cadena-puntas.webp"
     ],

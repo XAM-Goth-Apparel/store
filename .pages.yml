@@ -12,7 +12,7 @@ content:
       - name: id
         label: ID
         type: number
-        required: false
+        required: true
 
       - name: nombre
         label: Nombre
@@ -47,12 +47,23 @@ content:
         type: select
         options:
           values:
-            - { label: "Accesorios", value: "accesorios" }
-            - { label: "Camisas", value: "camisas" }
+            - { label: "Anillos", value: "anillos" }
+            - { label: "Aretes", value: "aretes" }
+            - { label: "Blusas y tops", value: "camisas" }
+            - { label: "Sacos y chaquetas", value: "chaquetas" }
+            - { label: "Gargantillas", value: "chokers" }
+            - { label: "Collares y cadenas", value: "collares" }
+            - { label: "Conjuntos", value: "conjuntos" }
+            - { label: "Corbatas", value: "corbatas" }
+            - { label: "Correas y cinturillas", value: "correas" }
             - { label: "Faldas", value: "faldas" }
+            - { label: "Garras", value: "garras" }
+            - { label: "Gorros y sombreros", value: "gorros" }
+            - { label: "Guantes", value: "guantes" }
             - { label: "Maletas", value: "maletas" }
             - { label: "Pantalones", value: "pantalones" }
             - { label: "Peluches", value: "peluches" }
+            - { label: "Pulseras y brazaletes", value: "pulseras" }
             - { label: "Zapatos", value: "zapatos" }
 
       - name: imagenes
@@ -60,7 +71,7 @@ content:
         type: image
         options:
           multiple: true
-            max: 20
+          max: 20
 
       - name: activo
         label: Activo
