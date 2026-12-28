@@ -33,12 +33,18 @@ function notice(text){
     setTimeout(()=>bar.remove(),4000);
 }
 function renderCart(){
+    for(const control of all('[data-clear], .bag > a[href="cart.html"]'))control.hidden=!cart.length;
     if($('#cart-page')||$('#bag-body')){
         if(!changes.length)changes=JSON.parse(sessionStorage.getItem('xam-changes')||'[]');
         if($('#cart-page')||$('#bag-body')?.closest('dialog')?.open)sessionStorage.removeItem('xam-changes');
     }
     const count=$('#bag-count');
-    if(count)count.textContent=countCart();
+    if(count&&Number(count.textContent)!==countCart()){
+        count.textContent=countCart();
+        if(!reducedMotion.matches)count.animate(
+            [{transform:'scale(1)'},{transform:'scale(1.55)',color:'#a62144'},{transform:'scale(1)'}],
+            {duration:380,easing:'ease-out'});
+    }
     const total=cart.reduce((sum,p)=>sum+p.precio*p.quantity,0);
     const items=cart.map(p=>`<div class="bag-row">
         <a href="products.html?id=${p.id}"><img ${atributosImagen(esc(p.imagen))} alt="${esc(p.nombre[idiomaActual])}"></a>
@@ -48,10 +54,13 @@ function renderCart(){
     </div>`).join('');
     for(const box of all('#cart-page,#bag-body')){
         box.innerHTML=(changes.length?`<p role="alert">${t('Revisa estos cambios','Review these changes')}<br>${changes.map(esc).join('<br>')}</p>`:'')+
-        (items?items+`<div class="bill"><b>Subtotal</b><b>${money(total)}</b></div>
-        <p>${t('Envío por cotizar según tu ubicación.','Shipping quoted separately based on location.')}</p>
+        (items?items+`<dl class="bill">
+          <dt>Subtotal</dt><dd>${money(total)}</dd>
+          <dt>${icon('truck')} ${t('Envío','Shipping')}</dt>
+          <dd>${t('Por cotizar según destino','Quoted by destination')}</dd>
+        </dl>
         <button class="add wide" data-order ${checking?'disabled':''}>${icon('whatsapp')} ${traducciones['cart-checkout'][idiomaActual]}</button>`:
-        `<p>${traducciones['cart-empty'][idiomaActual]}</p><a href="products.html">${traducciones['cart-continue'][idiomaActual]} →</a>`);
+        `<p>${traducciones['cart-empty'][idiomaActual]}</p>`);
     }
 }
 function orderURL(){

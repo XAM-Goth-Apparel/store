@@ -17,6 +17,35 @@ const read = key => {
 const favorites = new Set(read('xam-favorites'));
 const params = new URLSearchParams(location.search);
 const grid = $('#product-grid');
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+// Use only the already loaded thumbnail to fill space around wide photos.
+document.addEventListener('load',({target:img})=>{
+    if(img.id==='feature'&&!reducedMotion.matches){
+        img.animate([{opacity:.45},{opacity:1}],{duration:230});
+    }
+    if(!img.matches?.('.shop-grid .carousel-item img'))return;
+    const frame=img.parentElement;
+    const ratio=img.naturalWidth/img.naturalHeight;
+    if(Math.abs(ratio-.8)>.015){
+        frame.style.setProperty('--photo','url("'+img.currentSrc.replaceAll('"','%22')+'")');
+        frame.classList.add('framed');
+        frame.classList.toggle('portrait',ratio<.8);
+    }
+    img.classList.add('ready');
+},true);
+const reveal=new IntersectionObserver(entries=>{
+    for(const entry of entries)if(entry.isIntersecting){
+        entry.target.classList.add('revealed');
+        reveal.unobserve(entry.target);
+    }
+});
+function revealCards(container,skip=0){
+    for(const card of Array.from(container.children).slice(skip)){
+        if(!card.matches('.product-card'))continue;
+        card.classList.add('entering');
+        reveal.observe(card);
+    }
+}
 const filters = {q:'',category:'',price:'',sort:'new',limit:24,fav:params.has('favorites'),...history.state?.filters};
 let current, photo=0, lastPick;
 const dialog = document.createElement('dialog');
@@ -72,7 +101,7 @@ function tools(){
       ${select('sort',t('Orden','Sort'),[['new',t('Novedades','Newest')],['asc',t('Precio ↑','Price ↑')],['desc',t('Precio ↓','Price ↓')],['az','A – Z'],['za','Z – A']])}
     </div><div class="result-line"><button data-fav aria-pressed="${filters.fav}">${icon(filters.fav?'heart-fill':'heart')} ${t('Favoritos','Favorites')}</button><span id="results" role="status"></span><button data-reset>${t('Limpiar','Reset')}</button></div>`;
 }
-function renderGrid(){
+function renderGrid(skip=0){
     if(!grid)return;
     const url=new URL(location.href);
     if(filters.fav)url.searchParams.set('favorites','1');else url.searchParams.delete('favorites');
@@ -91,8 +120,10 @@ function renderGrid(){
     });
     const visible=list.slice(0,filters.limit);
     $('#results').textContent=visible.length+t(' de ',' of ')+list.length;
+    for(const card of grid.children)reveal.unobserve(card);
     all('#product-grid .carousel').forEach(el=>window.bootstrap?.Carousel.getInstance(el)?.dispose());
     grid.innerHTML=visible.map((p,i)=>card(p,i)).join('')||`<p class="empty">${filters.fav?t('No hay favoritos con estos filtros.','No favorites match these filters.'):t('Sin resultados. Prueba otra búsqueda.','No results. Try another search.')}</p>`;
+    revealCards(grid,skip);
     $('#more').innerHTML=list.length>visible.length?`<button class="outline" data-more>✦ ${t('Cargar más','Load more')}</button>`:'';
 }
 function showPhoto(i){
@@ -135,6 +166,7 @@ function pick(){
 const spanishTitle = document.title;
 function render(){
     document.documentElement.lang=idiomaActual;
+    $('#to-top')?.setAttribute('aria-label',t('Volver arriba','Back to top'));
     const pageName = grid ? 'Catalog' : $('#cart-page') ? 'Cart' : 'Gothic & Alternative Fashion in Colombia';
     document.title=t(spanishTitle,pageName+' | XAM Goth Apparel');
     $('.navbar-toggler').setAttribute('aria-label',t('Menú','Menu'));
@@ -157,7 +189,10 @@ function render(){
     navigation();
     if(grid){tools();renderGrid();}
     if($('#new-products-grid')){
-        $('#new-products-grid').innerHTML=active().sort((a,b)=>b.id-a.id).slice(0,4).map((p,i)=>card(p,i,true)).join('');
+        const home=$('#new-products-grid');
+        for(const card of home.children)reveal.unobserve(card);
+        home.innerHTML=active().sort((a,b)=>b.id-a.id).slice(0,4).map((p,i)=>card(p,i,true)).join('');
+        revealCards(home);
     }
     renderCart();
     faq();
@@ -165,13 +200,22 @@ function render(){
 function faq(){
     const box=$('#faq')||document.createElement('section');
     box.id='faq';
-    box.className='container';
-    box.innerHTML=`<h2>✦ ${t('Preguntas frecuentes','Frequently asked questions')}</h2>`+[
+    box.innerHTML=`<div class="container"><h2 class="section-title">✦ ${t('Preguntas frecuentes','Frequently asked questions')}</h2>`+[
       [t('¿Hacen envíos a toda Colombia?','Do you ship across Colombia?'),traducciones['shipping-text2'][idiomaActual]],
       [t('¿Cómo hago mi pedido?','How do I place my order?'),t('Agrega tus productos, revisa el carrito y envía el mensaje de WhatsApp para confirmar disponibilidad, envío y pago.','Add items, review your cart and send the WhatsApp message to confirm availability, shipping and payment.')],
       [t('¿Dónde puedo ver los productos?','Where can I see the products?'),`<a href="index.html#locations">${t('Puntos de venta y horarios en Villavicencio','Villavicencio locations and hours')}</a>`],
       [t('Tallas, pagos y cambios','Sizing, payment and exchanges'),`<a href="https://wa.me/573123271353">${t('Consulta las opciones de tu producto por WhatsApp antes de comprar.','Ask us about options for your item on WhatsApp before ordering.')}</a>`]
-    ].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+    ].map(([q,a],i)=>`<div class="question">
+        <button type="button" aria-expanded="false" aria-controls="answer-${i}">${q}</button>
+        <div id="answer-${i}" class="answer" inert><div><p>${a}</p></div></div>
+    </div>`).join('')+'</div>';
+    box.onclick=e=>{
+        const button=e.target.closest('button[aria-controls]');
+        if(!button)return;
+        const open=button.getAttribute('aria-expanded')==='true';
+        button.setAttribute('aria-expanded',String(!open));
+        button.nextElementSibling.inert=open;
+    };
     $('.footer-wrapper').before(box);
 }
 $('#tools')?.addEventListener('input',e=>{
@@ -210,7 +254,7 @@ document.addEventListener('click',async e=>{
         if(filters.fav)renderGrid();
     }else if('more' in d){
         filters.limit+=24;
-        renderGrid();
+        renderGrid(filters.limit-24);
         grid.children[filters.limit-24]?.querySelector('a')?.focus({preventScroll:true});
     }else if('reset' in d||'fav' in d){
         if('reset' in d)Object.assign(filters,{q:'',category:'',price:'',sort:'new',fav:false});
@@ -263,4 +307,18 @@ async function start(){
     }
 }
 window.addEventListener('pagehide',()=>{if(grid)history.replaceState({...history.state,scrollY:document.body.scrollTop||window.scrollY},'');});
+if(grid){
+    const topButton=document.createElement('button');
+    topButton.id='to-top';
+    topButton.innerHTML=icon('arrow-up');
+    topButton.hidden=true;
+    document.body.append(topButton);
+    document.addEventListener('scroll',()=>{
+        topButton.hidden=Math.max(window.scrollY,document.body.scrollTop)<innerHeight;
+    },{capture:true,passive:true});
+    topButton.onclick=()=>{
+        $('.header-wrapper').scrollIntoView({behavior:reducedMotion.matches?'instant':'smooth'});
+        $('#q')?.focus({preventScroll:true});
+    };
+}
 start();
