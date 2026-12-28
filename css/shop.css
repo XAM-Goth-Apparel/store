@@ -27,6 +27,24 @@ body:has(dialog[open]) { overflow:hidden; }
     transition:border-color .2s;
 }
 .toolbar select:hover {background-color:#151416;border-color:#736c76}
+.toolbar option {background:#151416;color:#fff}
+.toolbar option:is(:checked,:hover,:focus) {background:#fff;color:#000}
+@supports (appearance:base-select) and selector(::picker(select)) {
+    .toolbar select,.toolbar select::picker(select) {appearance:base-select}
+    .toolbar select::picker-icon {display:none}
+    .toolbar select::picker(select) {
+        margin-block:5px;padding:4px;max-height:min(55vh,420px);
+        background:#151416;border:1px solid var(--line);border-radius:8px;
+        box-shadow:0 12px 30px #0008;
+    }
+    .toolbar option {padding:9px 12px;border-radius:4px;cursor:pointer}
+    .toolbar option::checkmark {order:1;margin-left:auto;color:inherit}
+    .toolbar option:focus {outline:none}
+    .toolbar select:has(option:hover) option:not(:hover),
+    .toolbar select:not(:has(option:hover)):has(option:focus) option:not(:focus) {
+        background:#151416;color:#fff;
+    }
+}
 @media(forced-colors:active){.toolbar select {appearance:auto;background-image:none}}
 .toolbar label:focus-within,.toolbar select:focus,button:focus-visible,a:focus-visible {outline:2px solid #cda1b5;outline-offset:2px}
 .catalog-heading {display:flex;align-items:center;gap:24px;margin-bottom:24px}
