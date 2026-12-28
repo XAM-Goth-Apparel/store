@@ -4,13 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>XAM Goth Apparel | Moda Gótica y Alternativa en Colombia</title>
     <meta name="description" content="XAM Goth Apparel: Moda gótica y alternativa para los que viven fuera del molde. Envíos a toda Colombia. Descubre nuestra colección única.">
     <meta name="keywords" content="moda gótica, ropa alternativa, XAM Goth Apparel, ropa gótica Colombia, tienda gótica">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://xam-goth-apparel.github.io/store/">
-    
+
     <!-- ===== FAVICON ===== -->
     <link rel="icon" type="image/png" href="assets/images/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
@@ -27,7 +27,7 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400;1,500&family=Uncial+Antiqua&family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
-    
+
     <!-- CSS personalizado -->
     <link rel="stylesheet" href="css/style.css">
 
@@ -41,6 +41,7 @@
     gtag('config', 'G-8069FM2LFR');
     </script>
 
+    <link rel="stylesheet" href="css/shop.css">
 </head>
 
 <body>
@@ -59,7 +60,8 @@
                     </a>
 
                     <!-- Botón menú hamburguesa -->
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <div id="quick"></div>
+                    <button class="navbar-toggler" aria-label="Menu" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                         <span class="navbar-toggler-icon"></span>
                     </button>
                 </div>
@@ -105,13 +107,13 @@
             <div class="row align-items-center">
                 <div class="col-lg-6">
                     <h2 class="section-title" data-i18n="about-title">Sobre XAM</h2>
-                    
+
                     <p class="about-highlight" data-i18n="about-highlight-1">Nacimos lejos.</p>
                     <p class="about-highlight" data-i18n="about-highlight-2">Pero encontramos nuestro lugar aquí.</p>
-                    
+
                     <p data-i18n="about-text1">XAM Goth Apparel nació en Australia, Perth WA, buscando algo que simplemente no encontrábamos: una propuesta diferente para quienes querían vestir fuera de lo convencional.</p>
                     <p data-i18n="about-text2">Hoy, desde Colombia, seguimos con esa misma obsesión. Usamos las conexiones que hicimos en Australia para traer productos únicos a nuestro país. Amamos esta moda y queremos que más personas se enamoren de ella al entrar a nuestra tienda.</p>
-                    
+
                     <p class="about-highlight" data-i18n="about-highlight-3">No queremos vestir a todos.</p>
                     <p class="about-highlight" data-i18n="about-highlight-4">Queremos vestir a los que siempre fueron diferentes.</p>
                 </div>
@@ -131,7 +133,7 @@
                     <p class="about-highlight" data-i18n="new-subtitle">Lo más nuevo que tenemos para ti</p>
                 </div>
             </div>
-            <div class="row g-4" id="new-products-grid">
+            <div class="shop-grid" id="new-products-grid">
                 <!-- Los productos se cargarán con JavaScript -->
             </div>
             <div class="row mt-4">
@@ -190,7 +192,7 @@
             <!-- Título y descripción -->
             <div class="row mb-5">
                 <div class="col-12 text-center">
-                    <h2 class="section-title" data-i18n="map-title">🕯️ Nuestra casa, Tu próxima parada</h2>
+                    <h2 class="section-title" id="locations" data-i18n="map-title">🕯️ Nuestra casa, Tu próxima parada</h2>
                     <p class="text-muted mt-3" data-i18n="map-subtitle">
                         Actualmente nuestros productos están disponibles en nuestros puntos de venta.<br>
                         <small>¡Visítanos y descubre nuestra colección en persona!</small>
@@ -205,16 +207,16 @@
                 <div class="col-lg-6">
                     <div class="location-card">
                         <div class="location-map">
-                            <iframe 
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.5673574928055!2d-73.650902!3d4.1080567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3e2f39722edbe1%3A0xaf17d9769901a7f9!2sRestaurante%20Y%20Minimarket%20Coreano%20Saranghae!5e0!3m2!1ses-419!2sco!4v1785963107658!5m2!1ses-419!2sco" 
-                                width="100%" 
-                                height="300" 
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.5673574928055!2d-73.650902!3d4.1080567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3e2f39722edbe1%3A0xaf17d9769901a7f9!2sRestaurante%20Y%20Minimarket%20Coreano%20Saranghae!5e0!3m2!1ses-419!2sco!4v1785963107658!5m2!1ses-419!2sco"
+                                width="100%"
+                                height="300"
                                 allowfullscreen=""
                                 style="border:0; filter: grayscale(100%) brightness(0.7) contrast(1.3) invert(5%); -webkit-filter: grayscale(100%) brightness(0.7) contrast(1.3) invert(5%);"
                                 loading="lazy">
                             </iframe>
                         </div>
-                        
+
                         <div class="location-info">
                             <h4 class="location-name" data-i18n="map-partner-name">Restaurante y Minimarket Coreano Saranghae</h4>
                             <div class="location-detail">
@@ -237,10 +239,10 @@
                 <div class="col-lg-6">
                     <div class="location-card">
                         <div class="location-map">
-                            <iframe 
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d295.7663463746116!2d-73.63564750926614!3d4.153032866030805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3e2d7ef439d32f%3A0xce4f104d2d7dc11c!2sXAM%20Goth%20Apparel!5e0!3m2!1ses-419!2sco!4v1794349057294!5m2!1ses-419!2sco" 
-                                width="100%" 
-                                height="300" 
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d295.7663463746116!2d-73.63564750926614!3d4.153032866030805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3e2d7ef439d32f%3A0xce4f104d2d7dc11c!2sXAM%20Goth%20Apparel!5e0!3m2!1ses-419!2sco!4v1794349057294!5m2!1ses-419!2sco"
+                                width="100%"
+                                height="300"
                                 allowfullscreen=""
                                 style="border:0; filter: grayscale(100%) brightness(0.7) contrast(1.3) invert(5%); -webkit-filter: grayscale(100%) brightness(0.7) contrast(1.3) invert(5%);"
                                 loading="lazy"
@@ -307,13 +309,13 @@
         </div>
     </section>
 
-    
-    
+
+
     <!-- ============================================ -->
     <!-- DIV BLANCO que envuelve el PIE DE PÁGINA     -->
     <!-- ============================================ -->
     <div class="footer-wrapper">
-        
+
         <footer class="py-4">
             <div class="container text-center">
                 <p class="mb-2" style="color: #000000 !important;">
@@ -337,18 +339,9 @@
 
     <!-- Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/categories.js"></script>
     <script src="js/main.js"></script>
-
-    <!-- LIGHTBOX / MODAL -->
-    <div class="lightbox-overlay" id="lightbox">
-        <button class="lightbox-close" id="lightbox-close">✕</button>
-        <div class="lightbox-content">
-            <button class="lightbox-prev" id="lightbox-prev">‹</button>
-            <img id="lightbox-img" src="" alt="XAM Product">
-            <button class="lightbox-next" id="lightbox-next">›</button>
-        </div>
-        <div class="lightbox-counter" id="lightbox-counter">1 / 3</div>
-    </div>
-
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
 </body>
 </html>
