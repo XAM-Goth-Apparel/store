@@ -113,7 +113,7 @@ dialog.sheet[open] {animation:card-in .24s ease-out}
 :is(.shop-grid,.sheet,#cart-page,.bag) button.add:hover,#more button:hover,.sheet .outline:hover {background:#82263e;color:white}
 #more {text-align:center;margin-top:24px}
 #more:empty {display:none}
-.catalog-section + #faq {padding-top:1.5rem;padding-bottom:clamp(6rem,10vw,9rem)}
+.catalog-section + #faq {padding-top:1.5rem}
 #to-top {position:fixed;right:16px;bottom:20px;z-index:5;border-radius:50%;width:42px;height:42px;background:#141316ed;color:white;border:1px solid #777;animation:card-in .22s ease-out}
 .empty {grid-column:1/-1;padding:38px 0;text-align:center}
 dialog.sheet,dialog.bag {position:fixed;inset:0;margin:auto;width:min(920px,94vw);max-height:90dvh;color:var(--ink);background:#101012;border:1px solid #474249;padding:32px;border-radius:12px;overscroll-behavior:contain}
@@ -151,7 +151,8 @@ dl.bill {display:grid;grid-template-columns:auto 1fr;gap:9px 16px;margin:20px 0 
 .bill :nth-child(n+3) {font-size:.85rem;font-weight:400;color:#bbb6bf}
 .bill i {margin-right:4px}
 #cart-page .add {max-width:400px}
-#faq {padding:3rem 0 6rem;text-align:left}
+#faq {margin-top:auto;padding:3rem 0 6.25rem;text-align:left}
+#faq + .footer-wrapper {margin-top:0!important}
 #faq h2 {margin:0 0 1.5rem}
 #faq .question {border-bottom:1px solid var(--line)}
 #faq button {display:flex;align-items:center;justify-content:space-between;gap:18px;padding:1.15rem 0;width:100%;text-align:left;background:none;border:none;color:inherit;font-weight:500}
@@ -161,7 +162,7 @@ dl.bill {display:grid;grid-template-columns:auto 1fr;gap:9px 16px;margin:20px 0 
 #faq .answer>div {min-height:0;overflow:hidden}
 #faq button[aria-expanded=true]+.answer {grid-template-rows:1fr;opacity:1}
 #faq p {margin:0 0 20px;line-height:1.65;max-width:80ch}
-@media(max-width:767px){#faq {padding-block:2.5rem 4rem}#faq h2 {letter-spacing:1px}}
+@media(max-width:767px){#faq {padding-top:2.5rem}#faq h2 {letter-spacing:1px}}
 #faq a,#cart-page a,.bag a {color:inherit}
 #notice {text-align:center;padding:10px}
 @media(max-width:991px){
