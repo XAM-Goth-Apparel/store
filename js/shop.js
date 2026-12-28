@@ -99,7 +99,12 @@ function tools(){
         ['top',t('Más de $100.000','Over $100,000')]
       ])}
       ${select('sort',t('Orden','Sort'),[['new',t('Novedades','Newest')],['asc',t('Precio ↑','Price ↑')],['desc',t('Precio ↓','Price ↓')],['az','A – Z'],['za','Z – A']])}
-    </div><div class="result-line"><button data-fav aria-pressed="${filters.fav}">${icon(filters.fav?'heart-fill':'heart')} ${t('Favoritos','Favorites')}</button><span id="results" role="status"></span><button data-reset>${t('Limpiar','Reset')}</button></div>`;
+    </div>`;
+    const fav=$('[data-fav]');
+    fav.hidden=false;
+    fav.setAttribute('aria-pressed',String(filters.fav));
+    fav.innerHTML=icon(filters.fav?'heart-fill':'heart')+' '+t('Favoritos','Favorites');
+    $('[data-reset]').innerHTML=icon('arrow-counterclockwise')+' '+t('Limpiar','Reset');
 }
 function renderGrid(skip=0){
     if(!grid)return;
@@ -119,7 +124,8 @@ function renderGrid(skip=0){
         return ({asc:a.precio-b.precio,desc:b.precio-a.precio,az:cmp,za:-cmp,new:b.id-a.id})[filters.sort];
     });
     const visible=list.slice(0,filters.limit);
-    $('#results').textContent=visible.length+t(' de ',' of ')+list.length;
+    $('#results').innerHTML=`<strong>${visible.length}</strong> ${t('de','of')} ${list.length}<span class="visually-hidden">${t(' productos',' products')}</span>`;
+    $('[data-reset]').hidden=!(filters.q||filters.category||filters.price||filters.fav||filters.sort!=='new');
     for(const card of grid.children)reveal.unobserve(card);
     all('#product-grid .carousel').forEach(el=>window.bootstrap?.Carousel.getInstance(el)?.dispose());
     grid.innerHTML=visible.map((p,i)=>card(p,i)).join('')||`<p class="empty">${filters.fav?t('No hay favoritos con estos filtros.','No favorites match these filters.'):t('Sin resultados. Prueba otra búsqueda.','No results. Try another search.')}</p>`;

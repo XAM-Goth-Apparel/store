@@ -27,11 +27,33 @@ body:has(dialog[open]) { overflow:hidden; }
 .toolbar select:hover {background-color:#151416;border-color:#736c76}
 @media(forced-colors:active){.toolbar select {appearance:auto;background-image:none}}
 .toolbar label:focus-within,.toolbar select:focus,button:focus-visible,a:focus-visible {outline:2px solid #cda1b5;outline-offset:2px}
-.result-line,.bill {justify-content:space-between;margin:16px 0;color:#d3cfd4;font-size:.9rem}
+.catalog-heading {display:flex;align-items:center;gap:24px;margin-bottom:24px}
+.catalog-heading h1 {margin:0}
+.catalog-rule {height:1px;flex:1;background:linear-gradient(90deg,transparent,#484349);position:relative}
+.catalog-rule::after {content:"";position:absolute;right:0;top:-3px;width:7px;height:7px;transform:rotate(45deg);background:#928992}
+.result-line {gap:10px;font-size:.9rem;white-space:nowrap}
+#results {font-variant-numeric:tabular-nums;color:#bbb6bf;margin-right:10px}
+#results strong {color:var(--ink);font-weight:600}
+.result-line button {background:transparent;border:1px solid var(--line);color:var(--ink);padding:0 14px;min-height:42px;border-radius:7px;transition:background .2s,border-color .2s}
+.result-line i {margin-right:4px}
+.result-line [data-reset] {border-color:transparent;color:#c5c0c7;padding-inline:8px}
+.result-line button:hover {border-color:#756d78;background:#1b191d}
+.result-line [aria-pressed=true] {background:#29141c;color:#ffb6c8;border-color:#88344b}
+#tools {margin-bottom:24px}
+@media(max-width:991px){
+ .catalog-heading {flex-direction:column;align-items:stretch;gap:14px;margin-bottom:12px}
+ .catalog-heading h1 {align-self:flex-start}
+ .catalog-rule {display:none}
+ .result-line {font-size:.85rem;gap:6px}
+ .result-line button {padding-inline:10px}
+ #results {margin-right:auto}
+ #tools {margin-bottom:16px}
+}
+@media(max-width:359px){.result-line i {display:none}}
 :where(#tools,.shop-grid,.sheet,#more,#cart-page,.bag) button {
     color:inherit;background:transparent;border:0;padding:6px;
 }
-#tools [aria-pressed=true],.shop-grid .like[aria-pressed=true],.sheet .like[aria-pressed=true]{color:#f27795}
+.shop-grid .like[aria-pressed=true],.sheet .like[aria-pressed=true]{color:#f27795}
 .shop-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;text-align:left }
 .shop-grid .product-card {display:flex;flex-direction:column;border-radius:9px;background:#101012;transition:transform .2s,border-color .2s}
 .shop-grid .product-card:hover {transform:translateY(-3px);border-color:#79727c}

@@ -94,7 +94,15 @@
 
     <section class="py-5">
         <div class="container">
-            <h1 class="section-title text-start mb-4" data-i18n="catalog-title">Nuestros Productos</h1>
+            <div class="catalog-heading">
+                <h1 class="section-title text-start" data-i18n="catalog-title">Nuestros Productos</h1>
+                <span class="catalog-rule" aria-hidden="true"></span>
+                <div class="result-line">
+                    <span id="results" role="status" aria-atomic="true"></span>
+                    <button type="button" data-fav hidden></button>
+                    <button type="button" data-reset hidden></button>
+                </div>
+            </div>
             <div id="tools"></div>
             <div class="shop-grid" id="product-grid"></div>
             <div id="more"></div>
