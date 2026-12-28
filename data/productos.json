@@ -3141,5 +3141,277 @@
       "/assets/images/collar-cuarzo-blanco.webp"
     ],
     "activo": true
+  },
+  {
+    "id": 179,
+    "nombre": {
+      "es": "Saco Negro con Capucha y Borde Gris",
+      "en": "Black Zip-Up Hoodie with Gray Trim"
+    },
+    "descripcion": {
+      "es": "Saco negro con cierre frontal, bolsillos y capucha con borde peludo gris.",
+      "en": "Black zip-up hoodie with front pockets and fluffy gray trim around the hood."
+    },
+    "precio": 95000,
+    "categoria": "camisas",
+    "imagenes": [
+      "/assets/images/saco-capucha-gris.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 180,
+    "nombre": {
+      "es": "Blusa Ajustada de Manga Larga con Estampado Gótico",
+      "en": "Fitted Long-Sleeve Gothic Graphic Top"
+    },
+    "descripcion": {
+      "es": "Blusa negra ajustada de manga larga con cuello redondo y estampado blanco de alas y letras góticas.",
+      "en": "Fitted black long-sleeve top with a round neckline and a white wing and Gothic lettering print."
+    },
+    "precio": 45000,
+    "categoria": "camisas",
+    "imagenes": [
+      "/assets/images/blusa-manga-larga.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 181,
+    "nombre": {
+      "es": "Top Negro con Corchetes",
+      "en": "Black Hook-and-Eye Top"
+    },
+    "descripcion": {
+      "es": "Top negro sin mangas con costuras curvas y cuatro corchetes metálicos en la parte frontal.",
+      "en": "Black sleeveless top with curved seams and four metal hook-and-eye closures at the front."
+    },
+    "precio": 40000,
+    "categoria": "camisas",
+    "imagenes": [
+      "/assets/images/top-corchetes.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 182,
+    "nombre": {
+      "es": "Top Gótico de Tirantes con Mariposas",
+      "en": "Gothic Butterfly Print Cami Top"
+    },
+    "descripcion": {
+      "es": "Top corto negro de tirantes delgados con estampado de mariposas, letras y detalles ornamentales en tonos rojos y beige.",
+      "en": "Black cropped cami with thin straps and a butterfly print featuring lettering and ornate red and beige details."
+    },
+    "precio": 35000,
+    "categoria": "camisas",
+    "imagenes": [
+      "/assets/images/top-mariposas.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 183,
+    "nombre": {
+      "es": "Top Gótico de Tirantes con Costillas Rojas",
+      "en": "Red Ribcage Print Cami Top"
+    },
+    "descripcion": {
+      "es": "Top corto negro de tirantes delgados con estampado de costillas rojas y efecto desgastado.",
+      "en": "Black cropped cami with thin straps and a distressed red ribcage print."
+    },
+    "precio": 35000,
+    "categoria": "camisas",
+    "imagenes": [
+      "/assets/images/top-costillas-rojas.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 184,
+    "nombre": {
+      "es": "Blusa de Malla con Lunas y Serpientes",
+      "en": "Moon and Snake Mesh Top"
+    },
+    "descripcion": {
+      "es": "Blusa holgada de manga corta en malla gris con cuello negro y estampado de lunas, estrellas y serpientes.",
+      "en": "Loose gray mesh top with short sleeves, a black neckline, and a moon, star, and snake print."
+    },
+    "precio": 40000,
+    "categoria": "camisas",
+    "imagenes": [
+      "/assets/images/blusa-lunas.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 185,
+    "nombre": {
+      "es": "Correa Negra con Taches Piramidales",
+      "en": "Black Pyramid Stud Belt"
+    },
+    "descripcion": {
+      "es": "Correa negra ancha con tres filas de taches piramidales plateados y hebilla rectangular.",
+      "en": "Wide black belt with three rows of silver-tone pyramid studs and a rectangular buckle."
+    },
+    "precio": 45000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/correa-piramides.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 186,
+    "nombre": {
+      "es": "Correa Negra con Ojales y Taches",
+      "en": "Black Eyelet and Stud Belt"
+    },
+    "descripcion": {
+      "es": "Correa negra con ojales metálicos grandes, taches redondos y hebilla plateada.",
+      "en": "Black belt with large metal eyelets, round studs, and a silver-tone buckle."
+    },
+    "precio": 35000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/correa-ojales-negra.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 187,
+    "nombre": {
+      "es": "Correa Blanca con Ojales y Taches",
+      "en": "White Eyelet and Stud Belt"
+    },
+    "descripcion": {
+      "es": "Correa blanca con ojales metálicos grandes, taches redondos y hebilla plateada.",
+      "en": "White belt with large metal eyelets, round studs, and a silver-tone buckle."
+    },
+    "precio": 35000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/correa-ojales-blanca.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 188,
+    "nombre": {
+      "es": "Gorro Negro con Cuernos",
+      "en": "Black Horned Hat"
+    },
+    "descripcion": {
+      "es": "Gorro negro de textura peluda con dos cuernos curvos y solapas laterales.",
+      "en": "Fuzzy black hat with two curved horns and side flaps."
+    },
+    "precio": 75000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/gorro-cuernos.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 189,
+    "nombre": {
+      "es": "Gorro Negro con Orejeras",
+      "en": "Black Fuzzy Earflap Hat"
+    },
+    "descripcion": {
+      "es": "Gorro negro de textura suave y peluda con orejeras anchas.",
+      "en": "Soft, fuzzy black hat with wide earflaps."
+    },
+    "precio": 75000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/gorro-orejeras.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 190,
+    "nombre": {
+      "es": "Gorro Gótico con Cruces y Alas de Murciélago",
+      "en": "Gothic Cross and Bat Wing Beanie"
+    },
+    "descripcion": {
+      "es": "Gorro tejido negro con cruces, cadenas, imperdibles y pequeñas alas de murciélago en las esquinas.",
+      "en": "Black knit beanie with crosses, chains, safety pins, and small bat wings at the corners."
+    },
+    "precio": 75000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/gorro-cruces.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 191,
+    "nombre": {
+      "es": "Guantes Negros sin Dedos con Corazón",
+      "en": "Black Fingerless Heart Cutout Gloves"
+    },
+    "descripcion": {
+      "es": "Par de guantes negros sin dedos con perforaciones, abertura en forma de corazón y broche en la muñeca.",
+      "en": "Pair of black fingerless gloves with perforations, heart-shaped cutouts, and snap closures at the wrists."
+    },
+    "precio": 35000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/guantes-corazon.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 192,
+    "nombre": {
+      "es": "Peluche de Kuromi con Vestido a Cuadros",
+      "en": "Kuromi Plush in a Plaid Dress"
+    },
+    "descripcion": {
+      "es": "Peluche de Kuromi con vestido a cuadros, encaje negro y lazo a juego en la cabeza.",
+      "en": "Kuromi plush wearing a plaid dress with black lace and a matching bow."
+    },
+    "precio": 75000,
+    "categoria": "peluches",
+    "imagenes": [
+      "/assets/images/peluche-kuromi-vestido.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 193,
+    "nombre": {
+      "es": "Peluche de Kuromi con Calavera Rosa",
+      "en": "Kuromi Plush with Pink Skull"
+    },
+    "descripcion": {
+      "es": "Peluche de Kuromi con capucha oscura, calavera rosa y cuello con pompones rosados.",
+      "en": "Kuromi plush with a dark hood, a pink skull, and a collar with pink pom-poms."
+    },
+    "precio": 75000,
+    "categoria": "peluches",
+    "imagenes": [
+      "/assets/images/peluche-kuromi.webp"
+    ],
+    "activo": true
+  },
+  {
+    "id": 194,
+    "nombre": {
+      "es": "Cadena de Acero Inoxidable con Puntas",
+      "en": "Stainless Steel Spike Necklace"
+    },
+    "descripcion": {
+      "es": "Cadena de acero inoxidable con siete colgantes en forma de punta distribuidos a lo largo del frente.",
+      "en": "Stainless steel necklace with seven spike charms spaced across the front."
+    },
+    "precio": 25000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/cadena-puntas.webp"
+    ],
+    "activo": true
   }
 ]
