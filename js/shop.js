@@ -62,7 +62,13 @@ function tools(){
     $('#tools').innerHTML=`<div class="toolbar">
       <label>${icon('search')}<input type="search" id="q" aria-label="${search}" placeholder="${search}" value="${esc(filters.q)}"></label>
       ${select('category',t('Categoría','Category'),[['',t('Todas las categorías','All categories')],...[...counts].sort(([a],[b])=>label(a).localeCompare(label(b))).map(([k,n])=>[k,label(k)+' ('+n+')'])])}
-      ${select('price',t('Precio','Price'),[['',t('Precios','Any price')],['low','< $20.000'],['mid','$20.000 – $50.000'],['high','$50.001 – $100.000'],['top','> $100.000']])}
+      ${select('price',t('Precio','Price in COP'),[
+        ['',t('Precios','Price (COP)')],
+        ['low',t('Menos de $20.000','Under $20,000')],
+        ['mid',t('$20.000 – $50.000','$20,000 – $50,000')],
+        ['high',t('$50.001 – $100.000','$50,001 – $100,000')],
+        ['top',t('Más de $100.000','Over $100,000')]
+      ])}
       ${select('sort',t('Orden','Sort'),[['new',t('Novedades','Newest')],['asc',t('Precio ↑','Price ↑')],['desc',t('Precio ↓','Price ↓')],['az','A – Z'],['za','Z – A']])}
     </div><div class="result-line"><button data-fav aria-pressed="${filters.fav}">${icon(filters.fav?'heart-fill':'heart')} ${t('Favoritos','Favorites')}</button><span id="results" role="status"></span><button data-reset>${t('Limpiar','Reset')}</button></div>`;
 }
@@ -126,8 +132,23 @@ function pick(){
     if(p){lastPick=p.id;openDetail(p,0,true);}
 }
 
+const spanishTitle = document.title;
 function render(){
     document.documentElement.lang=idiomaActual;
+    const pageName = grid ? 'Catalog' : $('#cart-page') ? 'Cart' : 'Gothic & Alternative Fashion in Colombia';
+    document.title=t(spanishTitle,pageName+' | XAM Goth Apparel');
+    $('.navbar-toggler').setAttribute('aria-label',t('Menú','Menu'));
+    $('#languageDropdown').setAttribute('aria-label',t('Idioma','Language'));
+    const about=$('img[src$="about-placeholder.webp"]');
+    if(about){
+        about.alt=traducciones['about-title'][idiomaActual];
+        $('.chain-divider').alt='';
+        $('img[src$="shipping-colombia.webp"]').alt=t('Envíos a toda Colombia','Shipping across Colombia');
+        all('.location-card iframe').forEach(frame=>{
+            const key=frame.closest('.location-card').querySelector('.location-name').dataset.i18n;
+            frame.title=t('Mapa de ','Map of ')+traducciones[key][idiomaActual];
+        });
+    }
     $('#current-lang').textContent=idiomaActual.toUpperCase();
     all('[data-i18n]').forEach(el=>{
         const text=traducciones[el.dataset.i18n];

@@ -80,11 +80,11 @@
     "id": 5,
     "nombre": {
       "es": "Aretes de Cruz Gótica con Gema Roja",
-      "en": "Gothic Cross Red Gem Earrings"
+      "en": "Gothic Cross Earrings with Red Gems"
     },
     "descripcion": {
       "es": "Aretes de cruz gótica hechos de aleación de zinc y libres de níquel, con detalles de gema roja.",
-      "en": "Gothic cross earrings made of zinc alloy and nickel-free, with red gem details."
+      "en": "Nickel-free zinc alloy cross earrings with red gem accents."
     },
     "precio": 20000,
     "categoria": "aretes",
@@ -136,11 +136,11 @@
     "id": 8,
     "nombre": {
       "es": "Pulsera Gótica de Mano Esquelética con Cadena",
-      "en": "Skeletal Hand Chain Gothic Cuff"
+      "en": "Gothic Skeletal Hand Cuff with Chain"
     },
     "descripcion": {
       "es": "Pulsera gótica de mano esquelética hecha con cuero vegano, cadena y herrajes metálicos. Disponible en negro y blanco.",
-      "en": "Skeletal hand gothic cuff made of vegan leather, with chain and metallic hardware. Available in black and white."
+      "en": "Gothic vegan leather cuff with a skeletal hand, chain and metal hardware. Available in black and white."
     },
     "precio": 25000,
     "categoria": "pulseras",
@@ -154,11 +154,11 @@
     "id": 9,
     "nombre": {
       "es": "Zapatos Góticos de Plataforma con Cadena y Cruz",
-      "en": "Platform Gothic Shoes with Chain and Cross"
+      "en": "Gothic Platform Shoes with Chain and Cross"
     },
     "descripcion": {
       "es": "Zapatos góticos de plataforma de charol negro con correas, tachuelas, herrajes metálicos, cadena decorativa y detalle de cruz.",
-      "en": "Black patent leather platform gothic shoes with straps, studs, metallic hardware, decorative chain, and cross detail."
+      "en": "Black gothic platform shoes in patent leather with straps, studs, metal hardware, a decorative chain and a cross."
     },
     "precio": 120000,
     "categoria": "zapatos",
@@ -250,7 +250,7 @@
     "id": 14,
     "nombre": {
       "es": "Baphomet Malvado",
-      "en": "Evil Baphomet"
+      "en": "Evil Baphomet Plush"
     },
     "descripcion": {
       "es": "El hermano oscuro y edgy de nuestro Baphomet. Este peluche viene en negro con detalles rojos y un dije de estrella.",
@@ -286,7 +286,7 @@
     "id": 16,
     "nombre": {
       "es": "Collar Gótico de Corazón en Jaula de Huesos",
-      "en": "Gothic Heart in Bone Cage Necklace"
+      "en": "Gothic Heart Necklace with Bone Cage"
     },
     "descripcion": {
       "es": "Collar de cordón negro con eslabones decorativos y un dije central de corazón rojo rodeado por una jaula de huesos metálicos.",
@@ -356,7 +356,7 @@
     "id": 20,
     "nombre": {
       "es": "Collar Gótico Victoriano con Piedra Negra",
-      "en": "Victorian Gothic Black Stone Necklace"
+      "en": "Victorian Gothic Necklace with Black Stone"
     },
     "descripcion": {
       "es": "Collar gótico de cadena plateada con intrincados detalles victorianos, piedras negras centrales y cadenas colgantes decorativas.",
@@ -445,7 +445,7 @@
     "id": 25,
     "nombre": {
       "es": "Anillo de Pentagrama con Manos Esqueléticas",
-      "en": "Skeletal Hands Pentagram Ring"
+      "en": "Pentagram Ring with Skeletal Hands"
     },
     "descripcion": {
       "es": "Anillo de metal con un pentagrama central sostenido por manos esqueléticas que rodean el diseño.",
@@ -679,7 +679,7 @@
     "id": 38,
     "nombre": {
       "es": "Anillo de Cráneo de Carnero con Cruz Invertida",
-      "en": "Inverted Cross Ram Skull Ring"
+      "en": "Ram Skull Ring with Inverted Cross"
     },
     "descripcion": {
       "es": "Anillo con un diseño detallado de cráneo de carnero, con cuernos en espiral, ojos de gema roja y una cruz invertida en la frente.",
@@ -715,7 +715,7 @@
     "id": 40,
     "nombre": {
       "es": "Anillo de Esqueleto Soldado",
-      "en": "Soldier Skeleton Ring"
+      "en": "Skeleton Soldier Ring"
     },
     "descripcion": {
       "es": "Anillo de acero inoxidable con un diseño de cráneo que lleva una banda texturizada en la frente y un emblema circular en la parte superior.",
@@ -752,7 +752,7 @@
     "id": 42,
     "nombre": {
       "es": "Anillo de Calavera con Cuernos de Carnero",
-      "en": "Ram Horned Skull Ring"
+      "en": "Skull Ring with Ram Horns"
     },
     "descripcion": {
       "es": "Anillo de acero inoxidable con un diseño de calavera y cuernos de carnero en espiral, con detalles marcados en el cráneo y la mandíbula.",
@@ -788,7 +788,7 @@
     "id": 44,
     "nombre": {
       "es": "Anillo de Águila con Ojo Rojo",
-      "en": "ed-Eyed Eagle Ring"
+      "en": "Red-Eyed Eagle Ring"
     },
     "descripcion": {
       "es": "Anillo con un diseño detallado de cabeza de águila, con textura de plumas y un ojo con gema roja.",
@@ -806,7 +806,7 @@
     "id": 45,
     "nombre": {
       "es": "Collar de Encaje con Corazón Alado",
-      "en": "Lace Winged Heart Choker"
+      "en": "Lace Choker with Winged Heart"
     },
     "descripcion": {
       "es": "Collar de encaje negro con detalles calados, adornado con pequeñas cuentas facetadas y un dije central de corazón rojo con alas de murciélago.",
@@ -857,7 +857,7 @@
     "id": 48,
     "nombre": {
       "es": "Collar de Encaje Morado con Corazón Ornamentado",
-      "en": "Purple Lace Ornate Heart Choker"
+      "en": "Lace Choker with Purple Ribbon and Heart"
     },
     "descripcion": {
       "es": "Collar de encaje negro con listón morado, adornado con cadenas dobles y un dije central de corazón con detalles ornamentales y cuentas colgantes.",
@@ -874,7 +874,7 @@
     "id": 49,
     "nombre": {
       "es": "Gargantilla de Cuero con Ataúd y Esqueleto",
-      "en": "Leather Skeleton Coffin Choker"
+      "en": "Vegan Leather Skeleton Coffin Choker"
     },
     "descripcion": {
       "es": "Gargantilla de cuero vegano negro con ojales metálicos, adornada con una cadena y un dije central de ataúd con esqueleto sobre fondo rojo.",
@@ -891,7 +891,7 @@
     "id": 50,
     "nombre": {
       "es": "Gargantilla de Cuero con Nudo Celta",
-      "en": "Leather Celtic Knot Choker"
+      "en": "Vegan Leather Celtic Knot Choker"
     },
     "descripcion": {
       "es": "Gargantilla de cuero vegano negro con tachuelas metálicas, adornada con una cadena y un dije central de nudo celta.",
@@ -908,7 +908,7 @@
     "id": 51,
     "nombre": {
       "es": "Gargantilla de Cuero con Araña y Piedra Roja",
-      "en": "Leather Spider Red Stone Choker"
+      "en": "Vegan Leather Choker with Spider and Red Stone"
     },
     "descripcion": {
       "es": "Gargantilla de cuero vegano negro con ojales metálicos, adornada con una cadena y un dije central de araña con una piedra roja.",
@@ -925,7 +925,7 @@
     "id": 52,
     "nombre": {
       "es": "Gargantilla de Cuero con Cruz y Estrella",
-      "en": "Leather Cross and Star Choker"
+      "en": "Vegan Leather Choker with Cross and Star"
     },
     "descripcion": {
       "es": "Gargantilla de cuero vegano negro con ojales metálicos, adornada con una cadena y un dije central de cruz ornamentada con una estrella.",
@@ -942,7 +942,7 @@
     "id": 53,
     "nombre": {
       "es": "Gargantilla de Cuero con Piedra Negra y Rosa",
-      "en": "Leather Black Stone Rose Choker"
+      "en": "Vegan Leather Choker with Black Stone and Rose"
     },
     "descripcion": {
       "es": "Gargantilla de cuero vegano con ojales metálicos, cadena y dije ovalado de piedra negra con rosa y marco ornamentado.",
@@ -959,7 +959,7 @@
     "id": 54,
     "nombre": {
       "es": "Gargantilla de Cuero con Cruz y Piedra Negra",
-      "en": "Leather Cross Black Stone Choker"
+      "en": "Vegan Leather Choker with Cross and Black Stone"
     },
     "descripcion": {
       "es": "Gargantilla de cuero vegano con ojales metálicos, cadena y dije central de cruz ornamentada con piedra negra.",
@@ -977,7 +977,7 @@
     "id": 55,
     "nombre": {
       "es": "Aretes de Araña con Piedra Roja",
-      "en": "Spider Red Stone Earrings"
+      "en": "Spider Earrings with Red Stones"
     },
     "descripcion": {
       "es": "Aretes de araña con una piedra roja central. Disponibles en acabado negro o plateado.",
@@ -1063,7 +1063,7 @@
     "id": 60,
     "nombre": {
       "es": "Aretes de Gato Negro con Cuchillo",
-      "en": "Knife Black Cat Earrings"
+      "en": "Black Cat Earrings with Knife"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de gato negro de expresión enojada sosteniendo un cuchillo.",
@@ -1097,7 +1097,7 @@
     "id": 62,
     "nombre": {
       "es": "Aretes de Espada con Serpiente y Piedra Negra",
-      "en": "Snake Sword Black Stone Earrings"
+      "en": "Sword Earrings with Snake and Black Stone"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de espada y una serpiente enrollada, con una piedra negra en el centro.",
@@ -1200,7 +1200,7 @@
     "id": 68,
     "nombre": {
       "es": "Aretes de Mano Mística con Corazón Negro",
-      "en": "Mystic Hand Black Heart Earrings"
+      "en": "Mystic Hand Earrings with Black Hearts"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de mano mística que sostiene un corazón negro en la palma.",
@@ -1217,7 +1217,7 @@
     "id": 69,
     "nombre": {
       "es": "Aretes de Esqueleto Sirena",
-      "en": "Skeleton Mermaid Earrings"
+      "en": "Mermaid Skeleton Earrings"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de esqueleto con cola de sirena en tono plateado.",
@@ -1268,7 +1268,7 @@
     "id": 72,
     "nombre": {
       "es": "Aretes de Murciélago con Alas Rojas",
-      "en": "Red Winged Bat Earrings"
+      "en": "Red-Winged Bat Earrings"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de murciélago negro de alas rojas y cuerpo texturizado.",
@@ -1355,7 +1355,7 @@
     "id": 77,
     "nombre": {
       "es": "Aretes de Luna con Hada",
-      "en": "Moon Fairy Earrings"
+      "en": "Moon and Fairy Earrings"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de luna ornamentada y un hada sentada en su interior.",
@@ -1389,7 +1389,7 @@
     "id": 79,
     "nombre": {
       "es": "Aretes de Cruz Ornamentada Roja",
-      "en": "Red Ornate Cross Earrings"
+      "en": "Ornate Red Cross Earrings"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de cruz ornamentada en tono rojo y plateado.",
@@ -1406,7 +1406,7 @@
     "id": 80,
     "nombre": {
       "es": "Aretes de Cruz Ornamentada Plateada",
-      "en": "Silver Ornate Cross Earrings"
+      "en": "Ornate Silver Cross Earrings"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de cruz ornamentada calada en tono plateado.",
@@ -1441,11 +1441,11 @@
     "id": 82,
     "nombre": {
       "es": "Brazalete de Cuero Enrollado",
-      "en": "Wrap Leather Bracelet"
+      "en": "Leather Wrap Bracelet"
     },
     "descripcion": {
       "es": "Brazalete de Cuero Enrollado con Cierre Elástico",
-      "en": "Wrap Leather Bracelet with Elastic Closure"
+      "en": "Wraparound leather bracelet with an elastic closure."
     },
     "precio": 15000,
     "categoria": "pulseras",
@@ -1459,7 +1459,7 @@
     "id": 83,
     "nombre": {
       "es": "Brazalete de Cuero Estilo Biker",
-      "en": "Biker Style Leather Cuff"
+      "en": "Biker-Style Vegan Leather Cuff"
     },
     "descripcion": {
       "es": "Brazalete ancho de cuero vegano negro con tachuelas metálicas, hebillas decorativas y cierre ajustable.",
@@ -1477,7 +1477,7 @@
     "id": 84,
     "nombre": {
       "es": "Brazalete de Cuero con Calaveras y Tachuelas",
-      "en": "Skull Studded Leather Cuff"
+      "en": "Skull Studded Vegan Leather Cuff"
     },
     "descripcion": {
       "es": "Brazalete ancho de cuero vegano negro con tachuelas metálicas, calaveras laterales y una pieza central redondeada.",
@@ -1512,7 +1512,7 @@
     "id": 86,
     "nombre": {
       "es": "Brazalete de Cuero de Dos Tiras con Púas Largas",
-      "en": "Two-Strap Long Spiked Leather Cuff"
+      "en": "Double-Strap Vegan Leather Cuff with Long Spikes"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con dos tiras separadas, púas metálicas largas y cierre ajustable.",
@@ -1530,7 +1530,7 @@
     "id": 87,
     "nombre": {
       "es": "Brazalete de Cuero con Tachuelas Piramidales y Púas",
-      "en": "Pyramid Stud and Spike Leather Cuff"
+      "en": "Pyramid Stud and Spike Vegan Leather Cuff"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con tachuelas piramidales, púas cónicas y broches a presión.",
@@ -1548,7 +1548,7 @@
     "id": 88,
     "nombre": {
       "es": "Brazalete de Cuero Cubierto de Tachuelas Piramidales",
-      "en": "Full Pyramid Studded Leather Cuff"
+      "en": "Full Pyramid Studded Vegan Leather Cuff"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro completamente cubierto con tachuelas piramidales metálicas.",
@@ -1566,7 +1566,7 @@
     "id": 89,
     "nombre": {
       "es": "Brazalete de Cuero con Púas y Tachuelas Facetadas",
-      "en": "Spiked Faceted Studded Leather Cuff"
+      "en": "Vegan Leather Cuff with Spikes and Faceted Studs"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con púas cónicas, tachuelas facetadas y broches a presión.",
@@ -1584,7 +1584,7 @@
     "id": 90,
     "nombre": {
       "es": "Corbata de Cuero con Pentagrama",
-      "en": "Leather Pentagram Tie"
+      "en": "Vegan Leather Pentagram Tie"
     },
     "descripcion": {
       "es": "Corbata de cuero vegano negro con tachuelas metálicas y un pentagrama en el centro.",
@@ -1727,7 +1727,7 @@
     "id": 98,
     "nombre": {
       "es": "Collar de Cruz Ornamentada con Piedra Roja",
-      "en": "Ornate Cross Red Stone Necklace"
+      "en": "Ornate Cross Necklace with Red Stone"
     },
     "descripcion": {
       "es": "Collar de cordón negro con un dije de cruz ornamentada en tono plateado y una piedra roja en el centro.",
@@ -1761,7 +1761,7 @@
     "id": 100,
     "nombre": {
       "es": "Collar de Pentagrama con Símbolos",
-      "en": "Symbol Pentagram Necklace"
+      "en": "Pentagram Necklace with Symbols"
     },
     "descripcion": {
       "es": "Collar de cordón negro con un dije circular de pentagrama rodeado de símbolos grabados.",
@@ -1778,7 +1778,7 @@
     "id": 101,
     "nombre": {
       "es": "Collar de Dragón con Alas Rojas",
-      "en": "Red Winged Dragon Necklace"
+      "en": "Red-Winged Dragon Necklace"
     },
     "descripcion": {
       "es": "Collar de cordón negro con un dije de dragón en tono plateado, con alas rojas y una piedra central.",
@@ -1813,7 +1813,7 @@
     "id": 103,
     "nombre": {
       "es": "Collar de Pluma con Ojo y Piedra Morada",
-      "en": "Feather Eye Purple Stone Necklace"
+      "en": "Feather Necklace with Eye and Purple Stone"
     },
     "descripcion": {
       "es": "Collar de cordón negro con un dije de pluma texturizada en tono plateado y un ojo central con piedra morada.",
@@ -1934,7 +1934,7 @@
     "id": 110,
     "nombre": {
       "es": "Aretes de Cruz con Rosas y Corazón",
-      "en": "Rose Cross Heart Earrings"
+      "en": "Cross Earrings with Roses and Heart"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de cruz formada por rosas y un corazón central de cristal. Disponibles con corazón rojo o negro.",
@@ -1952,11 +1952,11 @@
     "id": 111,
     "nombre": {
       "es": "Aretes de Araña con Piedras en Corazón",
-      "en": "Spider Stone Heart Earrings"
+      "en": "Spider Earrings with Silver Heart Frames"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de araña con piedras azul y negra, dentro de un marco de corazón plateado.",
-      "en": "Dangle earrings with a spider design featuring blue and black stones, inside a silver heart frame."
+      "en": "Spider earrings with blue and black stones set inside silver-tone heart frames."
     },
     "precio": 20000,
     "categoria": "aretes",
@@ -2037,11 +2037,11 @@
     "id": 116,
     "nombre": {
       "es": "Aretes de Corazón Horror con Cuchillo",
-      "en": "Horror Heart Knife Earrings"
+      "en": "Horror Heart Earrings with Knife"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de corazón negro con la palabra \"HORROR\", un cuchillo clavado y una telaraña.",
-      "en": "Dangle earrings with a black heart design featuring the word \"HORROR\", a stabbed knife, and a spiderweb."
+      "en": "Black heart earrings with a knife, a spiderweb and the word “HORROR”."
     },
     "precio": 20000,
     "categoria": "aretes",
@@ -2071,7 +2071,7 @@
     "id": 118,
     "nombre": {
       "es": "Aretes de Araña con Piedra Negra",
-      "en": "Black Stone Spider Earrings"
+      "en": "Spider Earrings with Black Stones"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de araña en tono plateado y una piedra negra en el centro.",
@@ -2122,7 +2122,7 @@
     "id": 121,
     "nombre": {
       "es": "Brazalete de Cuero con Tachuelas Redondas y Púas Laterales",
-      "en": "Round Stud and Side Spike Leather Cuff"
+      "en": "Vegan Leather Cuff with Round Studs and Side Spikes"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con tachuelas redondas y púas metálicas laterales.",
@@ -2139,7 +2139,7 @@
     "id": 122,
     "nombre": {
       "es": "Brazal de Cuero con Tachuelas y Cordones",
-      "en": "Studded Lace-Up Leather Bracer"
+      "en": "Studded Lace-Up Vegan Leather Bracer"
     },
     "descripcion": {
       "es": "Brazal de cuero vegano negro con tachuelas redondas y cierre de cordones.",
@@ -2157,7 +2157,7 @@
     "id": 123,
     "nombre": {
       "es": "Anillo de Serpientes Entrelazadas con Piedra",
-      "en": "Intertwined Snakes Stone Ring"
+      "en": "Intertwined Snake Ring with Stone"
     },
     "descripcion": {
       "es": "Anillo con un diseño de serpientes o ramas entrelazadas, con una piedra central. Disponible con piedra negra o roja.",
@@ -2212,7 +2212,7 @@
     "id": 126,
     "nombre": {
       "es": "Anillo de Calavera con Textura de Panal y Ojo Rojo",
-      "en": "Honeycomb Skull Red Eye Ring"
+      "en": "Red-Eyed Honeycomb Skull Ring"
     },
     "descripcion": {
       "es": "Anillo con un diseño de calavera con textura de panal, un ojo de gema roja y detalles calados.",
@@ -2248,7 +2248,7 @@
     "id": 128,
     "nombre": {
       "es": "Anillo de Cruz Negra con Borde Plateado",
-      "en": "Black Cross Silver Edge Ring"
+      "en": "Black Cross Ring with Silver Trim"
     },
     "descripcion": {
       "es": "Anillo con un diseño de cruz negra con bordes plateados y puntas ornamentadas.",
@@ -2266,7 +2266,7 @@
     "id": 129,
     "nombre": {
       "es": "Anillo de Cruz Patada con Detalle Lateral",
-      "en": "Cross Pattée Side Detail Ring"
+      "en": "Cross Pattée Ring with Side Details"
     },
     "descripcion": {
       "es": "Anillo con un diseño de cruz patada en negro, con una pequeña cruz decorativa en el costado.",
@@ -2302,7 +2302,7 @@
     "id": 131,
     "nombre": {
       "es": "Anillo de Anubis con Anj",
-      "en": "Anubis with Ankh Ring"
+      "en": "Anubis Ring with Ankh"
     },
     "descripcion": {
       "es": "Anillo con un diseño detallado de la cabeza de Anubis, con tocado egipcio y el símbolo Anj en el costado.",
@@ -2319,7 +2319,7 @@
     "id": 132,
     "nombre": {
       "es": "Anillo de Araña en Telaraña con Piedra Negra",
-      "en": "Spider on Web Black Stone Ring"
+      "en": "Spiderweb Ring with Spider and Black Stone"
     },
     "descripcion": {
       "es": "Anillo con un diseño de araña sobre una telaraña, con una piedra negra en el centro.",
@@ -2354,7 +2354,7 @@
     "id": 134,
     "nombre": {
       "es": "Brazalete de Cuero con Doble Fila de Tachuelas Piramidales",
-      "en": "Double Row Pyramid Studded Leather Cuff"
+      "en": "Vegan Leather Cuff with Two Rows of Pyramid Studs"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con dos filas de tachuelas piramidales y cierre a presión.",
@@ -2460,7 +2460,7 @@
     "id": 140,
     "nombre": {
       "es": "Aretes de Estrella con Piedra Negra",
-      "en": "Star Black Stone Earrings"
+      "en": "Star Earrings with Black Stones"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de estrella de múltiples puntas en tono plateado, con una piedra negra en el centro.",
@@ -2511,7 +2511,7 @@
     "id": 143,
     "nombre": {
       "es": "Aretes de Murciélago con Piedra Roja",
-      "en": "Bat with Red Stone Earrings"
+      "en": "Bat Earrings with Red Stones"
     },
     "descripcion": {
       "es": "Aretes colgantes con un diseño de murciélago en tono plateado y una piedra roja en el centro.",
@@ -2528,7 +2528,7 @@
     "id": 144,
     "nombre": {
       "es": "Brazalete de Cuero con Anillas y Cadenas",
-      "en": "Leather Ring and Chain Cuff"
+      "en": "Vegan Leather Cuff with Metal Rings and Chains"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con anillas metálicas, cadenas decorativas y cierre ajustable.",
@@ -2545,7 +2545,7 @@
     "id": 145,
     "nombre": {
       "es": "Brazalete de Cuero con Hebilla Central y Tachuelas",
-      "en": "Center Buckle Studded Leather Cuff"
+      "en": "Center Buckle Studded Vegan Leather Cuff"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con hebilla central, tachuelas metálicas en las esquinas y costura decorativa.",
@@ -2562,7 +2562,7 @@
     "id": 146,
     "nombre": {
       "es": "Brazalete de Cuero con Cadena",
-      "en": "Leather Chain Cuff"
+      "en": "Vegan Leather Chain Cuff"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con una cadena metálica decorativa y cierre a presión.",
@@ -2579,7 +2579,7 @@
     "id": 147,
     "nombre": {
       "es": "Sombrero con Telaraña y Ojales Metálicos",
-      "en": "Spiderweb Metal Eyelet Hat"
+      "en": "Spiderweb Hat with Metal Eyelets"
     },
     "descripcion": {
       "es": "Sombrero negro con un pin de telaraña y araña, banda decorada con tachuelas y ojales metálicos en el ala.",
@@ -2684,7 +2684,7 @@
     "id": 153,
     "nombre": {
       "es": "Gorra de Cuero con Púas y Hebilla",
-      "en": "Spiked Leather Cap with Buckle"
+      "en": "Spiked Vegan Leather Cap with Buckle"
     },
     "descripcion": {
       "es": "Gorra de cuero vegano negro con púas metálicas en el frente y una hebilla decorativa en el lateral.",
@@ -2701,7 +2701,7 @@
     "id": 154,
     "nombre": {
       "es": "Gorra de Cuero Desgastada con Orejas de Murciélago y Púas",
-      "en": "Distressed Leather Bat Ear Cap with Spikes"
+      "en": "Distressed Vegan Leather Cap with Bat Ears and Spikes"
     },
     "descripcion": {
       "es": "Gorra de cuero vegano negro con acabado desgastado, orejas de murciélago, púas metálicas y una anilla colgante en el frente.",
@@ -2718,7 +2718,7 @@
     "id": 155,
     "nombre": {
       "es": "Brazalete de Cuero con Cruz de Calaveras y Piedras Negras",
-      "en": "Skull Cross Black Stone Leather Cuff"
+      "en": "Vegan Leather Cuff with Skull Cross and Black Stones"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con textura, una cruz central de calaveras, piedras negras incrustadas y borde de bolas metálicas.",
@@ -2735,7 +2735,7 @@
     "id": 156,
     "nombre": {
       "es": "Brazalete de Cuero con Daga de Calavera y Piedras Negras",
-      "en": "Skull Dagger Black Stone Leather Cuff"
+      "en": "Vegan Leather Cuff with Skull Dagger and Black Stones"
     },
     "descripcion": {
       "es": "Brazalete de cuero vegano negro con una daga central con calavera, piedras negras incrustadas y borde de bolas metálicas.",
@@ -2752,7 +2752,7 @@
     "id": 157,
     "nombre": {
       "es": "Falda Gótica con Cruz de Encaje y Cordones",
-      "en": "Gothic Lace Cross Lace-Up Skirt"
+      "en": "Lace-Up Gothic Skirt with Lace Cross"
     },
     "descripcion": {
       "es": "Falda negra de varias capas con un lazo de encaje en forma de cruz, una cruz rosa central y cordones laterales con ojales metálicos.",
@@ -2769,7 +2769,7 @@
     "id": 158,
     "nombre": {
       "es": "Collar de Corazón Alado con Piedra Clara",
-      "en": "Winged Heart Light Stone Necklace"
+      "en": "Winged Heart Necklace with Light-Colored Stone"
     },
     "descripcion": {
       "es": "Collar de cadena plateada con un dije de corazón de piedra clara rodeado por alas texturizadas.",
@@ -2786,7 +2786,7 @@
     "id": 159,
     "nombre": {
       "es": "Collar de Cuero Estampado de Tigre con Púas y Cruces",
-      "en": "Tiger Patterned Leather Spiked Cross Choker"
+      "en": "Tiger Print Choker with Spikes and Crosses"
     },
     "descripcion": {
       "es": "Collar de cuero vegano con estampado animal, eslabones metálicos, púas, pequeñas cruces colgantes y un dije central de estrella con cadenas.",
@@ -2821,7 +2821,7 @@
     "id": 161,
     "nombre": {
       "es": "Collar de Tiras Tipo Goma con Piedras Rojas y Cruces",
-      "en": "Rubber-Like Strap Choker with Red Stones and Crosses"
+      "en": "Black Strap Choker with Red Stones and Crosses"
     },
     "descripcion": {
       "es": "Collar de tiras negras tipo goma entrelazadas, con una piedra roja central, detalles de cruces y una cadena con dije colgante de piedra roja.",
@@ -2975,7 +2975,7 @@
     "id": 170,
     "nombre": {
       "es": "Cinturón con Doble Hebilla y Ojales",
-      "en": "Double Buckle Eyelet Belt"
+      "en": "Double-Buckle Eyelet Belt"
     },
     "descripcion": {
       "es": "Cinturón de cuero vegano negro con doble hebilla metálica y ojales decorativos en todo el largo.",
@@ -3009,7 +3009,7 @@
     "id": 172,
     "nombre": {
       "es": "Cinturilla Ancha con Anillas y Cadenas",
-      "en": "Wide Ring and Chain Corset Belt"
+      "en": "Wide Corset Belt with Rings and Chains"
     },
     "descripcion": {
       "es": "Cinturilla ancha de cuero vegano negro con elástico lateral, anillas metálicas y cadenas decorativas.",
