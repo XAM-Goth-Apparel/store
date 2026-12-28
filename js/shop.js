@@ -63,6 +63,7 @@ function updateFavorites(){
     const title=t('Favoritos','Favorites');
     if(!grid){
         const link=$('#quick [data-favorites]');
+        if(!link)return;
         link.setAttribute('aria-label',title+(n?' '+n:''));
         link.innerHTML=icon('heart')+badge;
         return;
@@ -73,7 +74,7 @@ function updateFavorites(){
     fav.innerHTML=icon(filters.fav?'heart-fill':'heart')+' '+title+badge;
 }
 function navigation(){
-    $('#quick').innerHTML=`${grid?'':'<a href="products.html?favorites" data-favorites></a>'}
+    $('#quick').innerHTML=`${$('#cart-page')?'<a href="products.html?favorites" data-favorites></a>':''}
     <a href="cart.html" data-cart aria-label="${t('Carrito','Cart')}">${icon('bag')}<small id="bag-count"></small></a>`;
     if(!grid)updateFavorites();
 }
