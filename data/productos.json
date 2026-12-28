@@ -3100,5 +3100,23 @@
       "/assets/images/47.webp"
     ],
     "activo": true
+  },
+  {
+    "id": 177,
+    "nombre": {
+      "es": "Top Gótico de Tirantes con Estampado de Costillas",
+      "en": "Gothic Ribcage Print Cami Top"
+    },
+    "descripcion": {
+      "es": "Top corto negro de tirantes delgados y escote redondo, con estampado frontal de costillas en tono beige y efecto desgastado.",
+      "en": "Black cropped cami top featuring thin straps, a scoop neckline, and a distressed beige ribcage print on the front."
+    },
+    "precio": 35000,
+    "categoria": "camisas",
+    "imagenes": [
+      "/assets/images/top-costillas-frente.webp",
+      "/assets/images/top-costillas-detalle.webp"
+    ],
+    "activo": true
   }
 ]
