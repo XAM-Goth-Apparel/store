@@ -1,0 +1,4 @@
+#flash {position:fixed;right:16px;bottom:20px;z-index:1100;display:grid;grid-template-columns:1fr 32px;gap:6px;max-width:min(390px,calc(100vw - 32px));background:#19171bef;border:1px solid #58515b;padding:15px 18px;border-radius:10px;box-shadow:0 12px 35px #0009;animation:flashIn .2s ease-out;font-size:.9rem}
+#flash a {color:#f4c3ce}
+#flash button {background:none;border:0;color:white;font-size:1.4rem;grid-area:1/2/3/3}
+@keyframes flashIn {from{opacity:0;transform:translateY(12px)}}
