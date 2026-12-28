@@ -3118,5 +3118,28 @@
       "/assets/images/top-costillas-detalle.webp"
     ],
     "activo": true
+  },
+  {
+    "id": 178,
+    "nombre": {
+      "es": "Collar con Punta de Cuarzo",
+      "en": "Quartz Point Necklace"
+    },
+    "descripcion": {
+      "es": "Collar de cordón negro con colgante de cuarzo en forma de punta y montura plateada. Disponible en rojo, amarillo, verde, azul, lila y blanco. Precio por unidad.",
+      "en": "Black cord necklace with a quartz point pendant in a silver-tone setting. Available in red, yellow, green, blue, lilac, and white. Price per necklace."
+    },
+    "precio": 15000,
+    "categoria": "accesorios",
+    "imagenes": [
+      "/assets/images/collar-cuarzo-colores.webp",
+      "/assets/images/collar-cuarzo-rojo.webp",
+      "/assets/images/collar-cuarzo-amarillo.webp",
+      "/assets/images/collar-cuarzo-verde.webp",
+      "/assets/images/collar-cuarzo-azul.webp",
+      "/assets/images/collar-cuarzo-lila.webp",
+      "/assets/images/collar-cuarzo-blanco.webp"
+    ],
+    "activo": true
   }
 ]
